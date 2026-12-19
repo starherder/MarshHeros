@@ -1,0 +1,77 @@
+# 仅忽略仓库根目录的本机 Defold 安装包和随附 JDK
+/Defold/
+
+# 本地 Defold 扩展及随附的许可证
+/Game/druid/
+/Game/event/
+/Game/imgui/
+/Game/druid-LICENSE
+/Game/event-LICENSE
+/Game/imgui-LICENSE.md
+/Game/Roboto-LICENSE.txt
+
+# Defold 工程缓存和本机设置
+.internal/
+.editor_settings
+.externalToolBuilders/
+.settings/
+.project
+.cproject
+
+# 构建中间文件和本地发布目录
+build/
+bundle/
+dist/
+out/
+/bin/
+/Web/
+/Windows/
+/.release-*/
+/.work/
+/*.zip
+/*.7z
+build_input_data.json
+*.apk
+*.aab
+*.ipa
+*.app/
+*.dmg
+*.exe
+*.pdb
+*.obj
+*.o
+*.ilk
+*.arcd
+*.arci
+*.dmanifest
+*.projectc
+*.luac
+
+# 编辑器、日志和系统临时文件
+.idea/
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+*~
+crash.dump
+_crash
+*.dmp
+imgui.ini
+
+# 本地配置、签名文件与密钥
+.env
+.env.*
+!.env.example
+manifest.private.der
+manifest.public.der
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.mobileprovision
