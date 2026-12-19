@@ -1,0 +1,11 @@
+name: "main"
+embedded_instances {
+  id: "greeting"
+  data: "components {\n"
+  "  id: \"label\"\n"
+  "  component: \"/main/greeting.label\"\n"
+  "}\n"
+  position { x: 400 y: 225 z: 0 }
+  rotation { x: 0 y: 0 z: 0 w: 1 }
+  scale3 { x: 2 y: 2 z: 1 }
+}

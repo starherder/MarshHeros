@@ -1,0 +1,14 @@
+[project]
+title = MarshHeros
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[display]
+width = 800
+height = 450
+
+[render]
+clear_color_red = 0.06
+clear_color_green = 0.12
+clear_color_blue = 0.16

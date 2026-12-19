@@ -38,3 +38,29 @@
 
 - 将 `Game/` 下的 Druid、Event、ImGui 和四份随附许可证加入 [`.gitignore`](../.gitignore)。138 个文件均保留在本机，忽略规则不影响后续的 `Game/game.project` 和游戏源码。
 - 本次提交包含 `.gitignore` 和 `doc/boss-commands.md`，目标分支为 [starherder/MarshHeros 的 main 分支](https://github.com/starherder/MarshHeros/tree/main)。本机的 Defold 安装目录和扩展不随仓库分发。
+
+## 005 · 2026-12-19 · 本地巡检会话上下文
+
+> 给我实现个功能，本地写个脚本，定时5分钟巡查所有本项目的会话，包括以后的新会话，检查它们上下文是否超过十万token，超过就提醒他们进行压缩，注意是本地实现，这些检查不要消耗token
+
+**工作结果**
+
+- 已安装 Windows 计划任务 `MarshHeros-ContextWatch`。用户登录期间每 5 分钟重新查找本项目的会话，自动纳入新会话，跳过 Codex 内部审批记录。
+- [巡检脚本](../tools/context-watch/watch.py) 只读本机 Codex 索引和会话日志，以最近一次 `last_token_usage.total_tokens` 估算上下文。巡检和提醒不联网、不向会话发消息、不调用模型。
+- 超过 100,000 tokens 时，Windows 弹窗列出会话和用量，提示手动执行 `/compact`。60 秒未确认则下轮仍超限时重试。确认后，巡检观察到用量降回阈值以内再超限才会重新提醒。
+- 已验证任务运行成功，实际扫描从 2 个会话增加到 3 个。模拟测试覆盖阈值、重复提醒、超时重试和压缩后恢复提醒。验证时没有实际超限会话。
+
+**本机维护**
+
+- 最新结果保存在 `%LOCALAPPDATA%\MarshHeros\ContextWatch\status.json`。修改脚本后，在仓库根目录运行 `& .\tools\context-watch\install.ps1` 更新本地副本。
+- 可在 Windows 任务计划程序中禁用或重新启用 `MarshHeros-ContextWatch`。
+
+## 006 · 2026-12-19 · 创建程序角色并运行最小 Defold 工程
+
+> 创建“程序”agent，给我先实现一个最简单的defold程序，要求可运行即可
+
+**工作结果**
+
+- “程序”agent（`programmer`）创建了 [Defold 工程](../Game/game.project)，使用内置字体居中显示 `Hello, World!`。本版通过 `Game/.defignore` 排除本地 Druid、Event 和 ImGui，保留扩展原文件。
+- 使用 Defold 1.14.2 构建 Windows x64 版。双击本机的 `Windows/MarshHeros/MarshHeros.exe` 即可运行，需保留同目录的游戏数据文件。
+- 实际启动两次，核对了窗口响应和文字居中效果，两次关闭后的退出码均为 0。

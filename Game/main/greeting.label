@@ -1,0 +1,6 @@
+text: "Hello, World!"
+font: "/builtins/fonts/default.font"
+material: "/builtins/fonts/label-df.material"
+size { x: 160 y: 32 z: 0 }
+color { x: 1 y: 1 z: 1 w: 1 }
+pivot: PIVOT_CENTER
