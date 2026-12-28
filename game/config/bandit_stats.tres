@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PieceStats" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://config/piece_stats.gd" id="1_stats"]
+[ext_resource type="Resource" path="res://config/impact.tres" id="2_impact"]
+
+[resource]
+script = ExtResource("1_stats")
+max_hp = 80
+attack = 12
+defense = 5
+skill = ExtResource("2_impact")

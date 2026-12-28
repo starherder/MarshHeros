@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PieceStats" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://config/piece_stats.gd" id="1_stats"]
+
+[resource]
+script = ExtResource("1_stats")
+max_hp = 9999
+attack = 0
+defense = 0

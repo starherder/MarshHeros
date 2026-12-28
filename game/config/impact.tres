@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ImpactSkill" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://config/impact_skill.gd" id="1_skill"]
+[ext_resource type="AudioStream" path="res://audio/impact.wav" id="2_hit"]
+
+[resource]
+resource_name = "撞击"
+script = ExtResource("1_skill")
+base_damage = 6
+windup_time = 0.04
+dash_time = 0.06
+hit_stop_time = 0.05
+recovery_time = 0.23
+recoil_time = 0.12
+flash_time = 0.08
+fade_time = 0.85
+retreat_px = 13.0
+lunge_px = 28.0
+recoil_px = 22.0
+text_seconds = 0.38
+text_rise_px = 46.0
+text_color = Color(1, 0.88, 0.48, 1)
+text_size = 24
+hit_sound = ExtResource("2_hit")
+sound_db = -3.0

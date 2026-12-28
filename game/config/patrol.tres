@@ -1,0 +1,74 @@
+[gd_resource type="BehaviorTree" format=3 uid="uid://bsamlagbbptsq"]
+
+[ext_resource type="Script" uid="uid://d0rf6g7nk85yq" path="res://piece/patrol_wait.gd" id="1_wait"]
+[ext_resource type="Script" uid="uid://bh66xdvt4xvhh" path="res://piece/patrol_at_waypoint.gd" id="2_at"]
+[ext_resource type="Script" uid="uid://dhhdwr7iwqrp2" path="res://piece/patrol_turn.gd" id="3_turn"]
+[ext_resource type="Script" uid="uid://8ivxv3c6ahmx" path="res://piece/patrol_step.gd" id="4_step"]
+[ext_resource type="Script" uid="uid://oajrkolhra71" path="res://piece/patrol_engage.gd" id="5_engage"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_patrol"]
+var/target/name = &"target"
+var/target/type = 2
+var/target/value = 0
+var/target/hint = 0
+var/target/hint_string = ""
+var/direction/name = &"direction"
+var/direction/type = 2
+var/direction/value = 1
+var/direction/hint = 0
+var/direction/hint_string = ""
+var/pause/name = &"pause"
+var/pause/type = 3
+var/pause/value = 0.0
+var/pause/hint = 0
+var/pause/hint_string = ""
+var/engaged/name = &"engaged"
+var/engaged/type = 1
+var/engaged/value = false
+var/engaged/hint = 0
+var/engaged/hint_string = ""
+
+[sub_resource type="BTAction" id="BTAction_engage"]
+custom_name = "等待行动结束，优先反击、追击或回岗"
+script = ExtResource("5_engage")
+
+[sub_resource type="BTCondition" id="BTCondition_at"]
+custom_name = "已到达目标路点"
+script = ExtResource("2_at")
+
+[sub_resource type="BTAction" id="BTAction_next"]
+custom_name = "切换到下一段"
+script = ExtResource("3_turn")
+
+[sub_resource type="BTAction" id="BTAction_wait"]
+custom_name = "路点休息，受击中断"
+script = ExtResource("1_wait")
+
+[sub_resource type="BTSequence" id="BTSequence_corner"]
+custom_name = "在出生点或本段终点休息"
+children = [SubResource("BTCondition_at"), SubResource("BTAction_next"), SubResource("BTAction_wait")]
+
+[sub_resource type="BTAction" id="BTAction_step"]
+custom_name = "沿本段连续走格"
+script = ExtResource("4_step")
+
+[sub_resource type="BTAction" id="BTAction_reverse"]
+custom_name = "反向切换路点"
+script = ExtResource("3_turn")
+reverse = true
+
+[sub_resource type="BTAction" id="BTAction_wait_reverse"]
+custom_name = "折返前休息，受击中断"
+script = ExtResource("1_wait")
+
+[sub_resource type="BTSequence" id="BTSequence_reverse"]
+custom_name = "受阻后休息并折返"
+children = [SubResource("BTAction_reverse"), SubResource("BTAction_wait_reverse")]
+
+[sub_resource type="BTSelector" id="BTSelector_decide"]
+custom_name = "优先战斗，否则分段巡逻"
+children = [SubResource("BTAction_engage"), SubResource("BTSequence_corner"), SubResource("BTAction_step"), SubResource("BTSequence_reverse")]
+
+[resource]
+blackboard_plan = SubResource("BlackboardPlan_patrol")
+root_task = SubResource("BTSelector_decide")

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="GameplayCueRegistry" format=3 uid="uid://cb4ewwcnsrpdy"]
+
+[ext_resource type="Script" uid="uid://c31mycy3sv3aq" path="res://addons/GodotGAS/cues/gameplay_cue_entry.gd" id="1_lwgxt"]
+[ext_resource type="Script" uid="uid://dkt21eabd45kx" path="res://addons/GodotGAS/cues/gameplay_cue_registry.gd" id="2_r5tf0"]
+
+[resource]
+script = ExtResource("2_r5tf0")

@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MarshHeros 0.17\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "TITLE"
+msgstr "MarshHeros"
+
+msgid "START"
+msgstr "开始"
+
+msgid "SETTINGS"
+msgstr "设置"
+
+msgid "FULLSCREEN"
+msgstr "全屏"
+
+msgid "VOLUME"
+msgstr "音量"
+
+msgid "DONE"
+msgstr "完成"
+
+msgid "SOLDIER"
+msgstr "小兵"
+
+msgid "BANDIT"
+msgstr "土匪"
+
+msgid "ROGUE"
+msgstr "流氓"
+
+msgid "TURTLE"
+msgstr "乌龟"
+
+msgid "IMPACT"
+msgstr "撞击"
+
+msgid "SLASH"
+msgstr "挥砍"
+
+msgid "BLEED"
+msgstr "流血"
+
+msgid "HINT_SELECT"
+msgstr "点击小兵选中"
+
+msgid "HINT_MOVE"
+msgstr "WASD 移动　·　相邻时继续向敌人移动，随机撞击或挥砍　·　点击空地取消"
+
+msgid "HINT_DEAD"
+msgstr "小兵阵亡　·　按 Esc 返回主界面"
+
+msgid "BACK"
+msgstr "返回主界面"
+
+msgid "LOCATION"
+msgstr "梁山泊"
+
+msgid "VERSION"
+msgstr "v%s"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="BoardRules" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://config/board_rules.gd" id="1_rules"]
+
+[resource]
+script = ExtResource("1_rules")
+map_size = Vector2i(64, 64)
+cell_size = 64
+spawn = Vector2i(33, 31)
+turtle_spawn = Vector2i(35, 32)
+step_seconds = 0.2
+patrol_points = Array[Vector2i]([Vector2i(34, 29), Vector2i(37, 29), Vector2i(37, 27), Vector2i(34, 27)])
+rogue_patrol_points = Array[Vector2i]([Vector2i(30, 32), Vector2i(30, 34), Vector2i(26, 34), Vector2i(26, 32)])
+patrol_pause_seconds = 1.6
+camera_drag_margin = 0.4
+camera_smoothing_speed = 6.0

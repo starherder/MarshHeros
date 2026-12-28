@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="GameplayTagRegistry" format=3]
+
+[ext_resource type="Script" path="res://addons/GodotGAS/gameplay_tag/gameplay_tag_registry.gd" id="1_uc3oo"]
+
+[resource]
+script = ExtResource("1_uc3oo")
+tags = Array[StringName]([&"Ability", &"Ability.Impact", &"Ability.Slash", &"Effect", &"Effect.Bleed", &"Effect.Hit"])
