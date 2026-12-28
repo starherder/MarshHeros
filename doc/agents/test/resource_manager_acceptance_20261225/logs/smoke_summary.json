@@ -1,0 +1,30 @@
+﻿[
+    {
+        "test":  "terrain",
+        "script":  "verify_terrain.gd",
+        "exit_code":  0,
+        "stdout":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_terrain.stdout.txt",
+        "stderr":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_terrain.stderr.txt"
+    },
+    {
+        "test":  "board",
+        "script":  "verify_board.gd",
+        "exit_code":  0,
+        "stdout":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_board.stdout.txt",
+        "stderr":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_board.stderr.txt"
+    },
+    {
+        "test":  "patrol",
+        "script":  "verify_patrol.gd",
+        "exit_code":  0,
+        "stdout":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_patrol.stdout.txt",
+        "stderr":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_patrol.stderr.txt"
+    },
+    {
+        "test":  "combat",
+        "script":  "verify_combat.gd",
+        "exit_code":  0,
+        "stdout":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_combat.stdout.txt",
+        "stderr":  "D:\\home\\github\\marsh-heros\\docs\\agents\\test\\resource_manager_acceptance_20261225\\logs\\smoke_combat.stderr.txt"
+    }
+]

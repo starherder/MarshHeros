@@ -1,0 +1,4 @@
+﻿CHANGED	addons/resource_manager/resource_editor.gd
+ADDED	addons/resource_manager/resource_editor.gd.uid
+CHANGED	addons/resource_manager/resource_manager.gd
+ADDED	addons/resource_manager/resource_manager.gd.uid

@@ -1,0 +1,2607 @@
+{
+	"activation_method": "injected_left_click_on_main_tab",
+	"button_wait_ms": 12000,
+	"chosen_type_index": 8,
+	"current_stage": "final",
+	"data_box_found": true,
+	"display_driver": "Windows",
+	"dock_class": "PanelContainer",
+	"dock_found_after_attempt": true,
+	"dock_found_before_switch": true,
+	"dock_node_name": "ResourceEditor",
+	"dock_parent_chain": [
+		{
+			"class": "PanelContainer",
+			"node_name": "ResourceEditor",
+			"script": "res://addons/resource_manager/resource_editor.gd",
+			"visible": true
+		},
+		{
+			"class": "EditorDock",
+			"node_name": "@EditorDock@22716",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "EditorMainScreen",
+			"node_name": "@EditorMainScreen@166",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@103",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "VSplitContainer",
+			"node_name": "@VSplitContainer@102",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitCenter",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@38",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockHSplitMain",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitMain",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@16",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "Panel",
+			"node_name": "@Panel@14",
+			"script": "",
+			"visible": true
+		},
+		{
+			"class": "EditorNode",
+			"node_name": "@EditorNode@21317",
+			"script": "",
+			"visible": null
+		},
+		{
+			"class": "Window",
+			"node_name": "root",
+			"script": "",
+			"visible": null
+		}
+	],
+	"dock_visible_after_attempt": true,
+	"dock_visible_after_click_before_fallback": true,
+	"dock_visible_after_force": true,
+	"dock_visible_at_settle": true,
+	"dock_visible_before_switch": true,
+	"editor_hint": true,
+	"engine": {
+		"build": "official",
+		"hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+		"hex": 264192,
+		"major": 4,
+		"minor": 8,
+		"patch": 0,
+		"status": "stable",
+		"string": "4.8-stable (official)",
+		"timestamp": 0
+	},
+	"expect_target": true,
+	"expected_rows": 2,
+	"finished_at_local": "2026-12-25 12:02:40",
+	"forced_non_target_screen": "3D",
+	"header_box_found": true,
+	"injected_click_position": [
+		1460.0,
+		21.5
+	],
+	"is_plugin_enabled_api": true,
+	"main_screen_children_after_switch": [],
+	"main_screen_children_before_switch": [],
+	"out_dir": "D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/original_click_from_other_tab",
+	"out_dir_error": 0,
+	"plugin_cfg_exists": true,
+	"probe_ok": true,
+	"project_path": "D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/isolated/game/",
+	"reload_button_found": true,
+	"reload_button_pressed": true,
+	"reload_type": "ImpactSkill",
+	"resource_type_options": [
+		"AttributeData",
+		"BoardRules",
+		"GameplayCueEntry",
+		"GameplayCueRegistry",
+		"GameplayEffect",
+		"GameplayEffectModifier",
+		"GameplayTagQuery",
+		"GameplayTagRegistry",
+		"ImpactSkill",
+		"PieceStats"
+	],
+	"saved_enabled_plugins": [
+		"res://addons/GodotGAS/plugin.cfg",
+		"res://addons/resource_manager/plugin.cfg",
+		"res://addons/rm_acceptance_probe/plugin.cfg"
+	],
+	"screenshot": {
+		"error": 0,
+		"height": 1377,
+		"ok": true,
+		"path": "D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/original_click_from_other_tab/editor_click_from_other_tab.png",
+		"width": 2560
+	},
+	"selected_type": "ImpactSkill",
+	"started_at_local": "2026-12-25 12:01:54",
+	"tab_current_after_force": 1,
+	"tab_current_at_settle": 6,
+	"table_header_count": 22,
+	"table_header_texts": [
+		"Kind",
+		"Base Damage",
+		"Bleed Ticks",
+		"Bleed Interval",
+		"Bleed Damage",
+		"Windup Time",
+		"Dash Time",
+		"Hit Stop Time",
+		"Recovery Time",
+		"Recoil Time",
+		"Flash Time",
+		"Fade Time",
+		"Retreat Px",
+		"Lunge Px",
+		"Recoil Px",
+		"Text Seconds",
+		"Text Rise Px",
+		"Text Color",
+		"Text Size",
+		"Hit Sound",
+		"Sound Db"
+	],
+	"table_ok": true,
+	"table_reload_attempted": true,
+	"table_row_count": 2,
+	"table_rows": [
+		{
+			"node_name": "@HBoxContainer@22822",
+			"value_count": 24,
+			"values": [
+				{
+					"class": "OptionButton",
+					"index": 0,
+					"value": "Impact"
+				},
+				{
+					"class": "SpinBox",
+					"value": 6.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 1.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 1.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 1.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 13.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 28.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 22.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 46.0
+				},
+				{
+					"class": "ColorPickerButton",
+					"value": "ffe07aff"
+				},
+				{
+					"class": "SpinBox",
+					"value": 24.0
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "这个AudioStreamWAV是场景之外的。\n左键点击将其唯一化。"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "res://audio/impact.wav\n类型： AudioStreamWAV"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "Quick Load"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": ""
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				}
+			]
+		},
+		{
+			"node_name": "@HBoxContainer@22900",
+			"value_count": 24,
+			"values": [
+				{
+					"class": "OptionButton",
+					"index": 1,
+					"value": "Slash"
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 3.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 1.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 2.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 1.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 5.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 12.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 8.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				},
+				{
+					"class": "SpinBox",
+					"value": 46.0
+				},
+				{
+					"class": "ColorPickerButton",
+					"value": "ff8f47ff"
+				},
+				{
+					"class": "SpinBox",
+					"value": 24.0
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "这个AudioStreamWAV是场景之外的。\n左键点击将其唯一化。"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "res://audio/slash.wav\n类型： AudioStreamWAV"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": "Quick Load"
+				},
+				{
+					"class": "Button",
+					"text": "",
+					"tooltip": ""
+				},
+				{
+					"class": "SpinBox",
+					"value": 0.0
+				}
+			]
+		}
+	],
+	"table_title": "Attribute Data",
+	"table_title_after_reload": "Attribute Data",
+	"tag": "click_from_other_tab",
+	"target_button_class": "",
+	"target_button_found": false,
+	"target_button_path": "",
+	"target_button_pressed_state": false,
+	"target_button_text_after_wait": "",
+	"target_button_tooltip": "",
+	"target_plugin": "res://addons/resource_manager/plugin.cfg",
+	"target_tab_current_after_attempt": 6,
+	"target_tab_current_after_click": 6,
+	"target_tab_current_before_click": 1,
+	"target_tab_found": true,
+	"target_tab_found_initial": true,
+	"target_tab_index": 6,
+	"target_tab_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@161/@TabBar@163",
+	"target_tab_rect_local": [
+		482.0,
+		0.0,
+		176.0,
+		35.0
+	],
+	"target_tab_title": "ResourceManager",
+	"target_ui_observed": true,
+	"top_area_controls_before_click": [
+		{
+			"class": "Panel",
+			"node_name": "@Panel@14",
+			"node_path": "/root/@EditorNode@21317/@Panel@14",
+			"rect": [
+				0.0,
+				0.0,
+				2560.0,
+				1377.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@16",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16",
+			"rect": [
+				4.0,
+				4.0,
+				2552.0,
+				1369.0
+			]
+		},
+		{
+			"class": "EditorTitleBar",
+			"node_name": "@EditorTitleBar@17",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17",
+			"rect": [
+				4.0,
+				4.0,
+				2552.0,
+				35.0
+			]
+		},
+		{
+			"class": "MenuBar",
+			"node_name": "@MenuBar@5174",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@MenuBar@5174",
+			"rect": [
+				4.0,
+				8.0,
+				230.0,
+				27.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5175",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@5175",
+			"rect": [
+				238.0,
+				4.0,
+				652.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@161",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@161",
+			"rect": [
+				890.0,
+				4.0,
+				780.0,
+				35.0
+			]
+		},
+		{
+			"class": "TabBar",
+			"current_tab": 1,
+			"node_name": "@TabBar@163",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@161/@TabBar@163",
+			"rect": [
+				890.0,
+				4.0,
+				780.0,
+				35.0
+			],
+			"tabs": [
+				"2D",
+				"3D",
+				"Script",
+				"Game",
+				"Asset Store",
+				"LimboAI",
+				"ResourceManager",
+				"GodotGAS"
+			]
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@5177",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@Control@5177",
+			"rect": [
+				1670.0,
+				4.0,
+				678.0,
+				35.0
+			]
+		},
+		{
+			"class": "EditorRunBar",
+			"node_name": "@EditorRunBar@5230",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5178",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@5180",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5181",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181",
+			"rect": [
+				2356.0,
+				8.0,
+				192.0,
+				27.0
+			]
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5182",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5182",
+			"rect": [
+				2356.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Run the project's main scene."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5183",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5183",
+			"rect": [
+				2388.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Pause the running project's execution for debugging."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5184",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5184",
+			"rect": [
+				2420.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Stop the currently running project."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5216",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5216",
+			"rect": [
+				2456.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Play the currently edited scene."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5217",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5217",
+			"rect": [
+				2488.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Play a custom scene."
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@5218",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218",
+			"rect": [
+				2520.0,
+				8.0,
+				28.0,
+				27.0
+			]
+		},
+		{
+			"class": "MenuButton",
+			"node_name": "@MenuButton@5229",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218/@MenuButton@5229",
+			"rect": [
+				2520.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Enable Movie Maker mode.\nThe project will run at stable FPS and the visual and audio output will be recorded to a video file."
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitMain",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain",
+			"rect": [
+				4.0,
+				43.0,
+				2552.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockHSplitMain",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain",
+			"rect": [
+				4.0,
+				43.0,
+				2552.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitLeftR",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR",
+			"rect": [
+				4.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		},
+		{
+			"class": "SideDockTabContainer",
+			"node_name": "DockSlotLeftUR",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR",
+			"rect": [
+				4.0,
+				43.0,
+				280.0,
+				663.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@38",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitCenter",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1330.0
+			]
+		},
+		{
+			"class": "VSplitContainer",
+			"node_name": "@VSplitContainer@102",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1284.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@103",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1284.0
+			]
+		},
+		{
+			"class": "EditorSceneTabs",
+			"node_name": "@EditorSceneTabs@134",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@104",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@105",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105",
+			"rect": [
+				287.0,
+				43.0,
+				1985.0,
+				32.0
+			]
+		},
+		{
+			"class": "TabBar",
+			"current_tab": 0,
+			"node_name": "@TabBar@107",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107",
+			"rect": [
+				287.0,
+				43.0,
+				1893.0,
+				32.0
+			],
+			"tabs": [
+				"main"
+			]
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@118",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107/@Button@118",
+			"rect": [
+				403.0,
+				43.0,
+				32.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": "添加新场景。"
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@119",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Control@119",
+			"rect": [
+				2184.0,
+				43.0,
+				24.0,
+				32.0
+			]
+		},
+		{
+			"class": "MenuButton",
+			"node_name": "@MenuButton@130",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@MenuButton@130",
+			"rect": [
+				2212.0,
+				43.0,
+				28.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": ""
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@160",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Button@160",
+			"rect": [
+				2244.0,
+				43.0,
+				28.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": "Toggle distraction-free mode."
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@131",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@Control@131",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "Control",
+			"node_name": "Menu",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu",
+			"rect": [
+				0.0,
+				0.0,
+				1280.0,
+				720.0
+			]
+		},
+		{
+			"class": "ColorRect",
+			"node_name": "Background",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Background",
+			"rect": [
+				0.0,
+				0.0,
+				1280.0,
+				720.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitRightL",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL",
+			"rect": [
+				2276.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		},
+		{
+			"class": "SideDockTabContainer",
+			"node_name": "DockSlotRightUL",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL",
+			"rect": [
+				2276.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		}
+	],
+	"top_area_controls_before_switch": [
+		{
+			"class": "Panel",
+			"node_name": "@Panel@14",
+			"node_path": "/root/@EditorNode@21317/@Panel@14",
+			"rect": [
+				0.0,
+				0.0,
+				2560.0,
+				1377.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@16",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16",
+			"rect": [
+				4.0,
+				4.0,
+				2552.0,
+				1369.0
+			]
+		},
+		{
+			"class": "EditorTitleBar",
+			"node_name": "@EditorTitleBar@17",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17",
+			"rect": [
+				4.0,
+				4.0,
+				2552.0,
+				35.0
+			]
+		},
+		{
+			"class": "MenuBar",
+			"node_name": "@MenuBar@5174",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@MenuBar@5174",
+			"rect": [
+				4.0,
+				8.0,
+				230.0,
+				27.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5175",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@5175",
+			"rect": [
+				238.0,
+				4.0,
+				652.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@161",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@161",
+			"rect": [
+				890.0,
+				4.0,
+				780.0,
+				35.0
+			]
+		},
+		{
+			"class": "TabBar",
+			"current_tab": 6,
+			"node_name": "@TabBar@163",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@HBoxContainer@161/@TabBar@163",
+			"rect": [
+				890.0,
+				4.0,
+				780.0,
+				35.0
+			],
+			"tabs": [
+				"2D",
+				"3D",
+				"Script",
+				"Game",
+				"Asset Store",
+				"LimboAI",
+				"ResourceManager",
+				"GodotGAS"
+			]
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@5177",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@Control@5177",
+			"rect": [
+				1670.0,
+				4.0,
+				678.0,
+				35.0
+			]
+		},
+		{
+			"class": "EditorRunBar",
+			"node_name": "@EditorRunBar@5230",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5178",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@5180",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180",
+			"rect": [
+				2352.0,
+				4.0,
+				200.0,
+				35.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@5181",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181",
+			"rect": [
+				2356.0,
+				8.0,
+				192.0,
+				27.0
+			]
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5182",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5182",
+			"rect": [
+				2356.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Run the project's main scene."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5183",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5183",
+			"rect": [
+				2388.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Pause the running project's execution for debugging."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5184",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5184",
+			"rect": [
+				2420.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Stop the currently running project."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5216",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5216",
+			"rect": [
+				2456.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Play the currently edited scene."
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@5217",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5217",
+			"rect": [
+				2488.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Play a custom scene."
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@5218",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218",
+			"rect": [
+				2520.0,
+				8.0,
+				28.0,
+				27.0
+			]
+		},
+		{
+			"class": "MenuButton",
+			"node_name": "@MenuButton@5229",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218/@MenuButton@5229",
+			"rect": [
+				2520.0,
+				8.0,
+				28.0,
+				27.0
+			],
+			"text": "",
+			"tooltip": "Enable Movie Maker mode.\nThe project will run at stable FPS and the visual and audio output will be recorded to a video file."
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitMain",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain",
+			"rect": [
+				4.0,
+				43.0,
+				2552.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockHSplitMain",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain",
+			"rect": [
+				4.0,
+				43.0,
+				2552.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitLeftR",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR",
+			"rect": [
+				4.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		},
+		{
+			"class": "SideDockTabContainer",
+			"node_name": "DockSlotLeftUR",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR",
+			"rect": [
+				4.0,
+				43.0,
+				280.0,
+				663.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@38",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1330.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitCenter",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1330.0
+			]
+		},
+		{
+			"class": "VSplitContainer",
+			"node_name": "@VSplitContainer@102",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1284.0
+			]
+		},
+		{
+			"class": "VBoxContainer",
+			"node_name": "@VBoxContainer@103",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				1284.0
+			]
+		},
+		{
+			"class": "EditorSceneTabs",
+			"node_name": "@EditorSceneTabs@134",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "PanelContainer",
+			"node_name": "@PanelContainer@104",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "HBoxContainer",
+			"node_name": "@HBoxContainer@105",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105",
+			"rect": [
+				287.0,
+				43.0,
+				1985.0,
+				32.0
+			]
+		},
+		{
+			"class": "TabBar",
+			"current_tab": 0,
+			"node_name": "@TabBar@107",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107",
+			"rect": [
+				287.0,
+				43.0,
+				1893.0,
+				32.0
+			],
+			"tabs": [
+				"main"
+			]
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@118",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107/@Button@118",
+			"rect": [
+				403.0,
+				43.0,
+				32.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": "添加新场景。"
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@119",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Control@119",
+			"rect": [
+				2184.0,
+				43.0,
+				24.0,
+				32.0
+			]
+		},
+		{
+			"class": "MenuButton",
+			"node_name": "@MenuButton@130",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@MenuButton@130",
+			"rect": [
+				2212.0,
+				43.0,
+				28.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": ""
+		},
+		{
+			"class": "Button",
+			"node_name": "@Button@160",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Button@160",
+			"rect": [
+				2244.0,
+				43.0,
+				28.0,
+				32.0
+			],
+			"text": "",
+			"tooltip": "Toggle distraction-free mode."
+		},
+		{
+			"class": "Control",
+			"node_name": "@Control@131",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@Control@131",
+			"rect": [
+				287.0,
+				43.0,
+				1986.0,
+				32.0
+			]
+		},
+		{
+			"class": "Control",
+			"node_name": "Menu",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu",
+			"rect": [
+				0.0,
+				0.0,
+				1280.0,
+				720.0
+			]
+		},
+		{
+			"class": "ColorRect",
+			"node_name": "Background",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Background",
+			"rect": [
+				0.0,
+				0.0,
+				1280.0,
+				720.0
+			]
+		},
+		{
+			"class": "DockSplitContainer",
+			"node_name": "DockVSplitRightL",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL",
+			"rect": [
+				2276.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		},
+		{
+			"class": "SideDockTabContainer",
+			"node_name": "DockSlotRightUL",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL",
+			"rect": [
+				2276.0,
+				43.0,
+				280.0,
+				1330.0
+			]
+		}
+	],
+	"type_selector_found": true,
+	"user_data_dir": "D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/isolated/userdata_click2/Roaming/Godot/app_userdata/MarshHeros",
+	"visible_buttons_after_switch": [
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5182",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5182",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Run the project's main scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5183",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5183",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Pause the running project's execution for debugging."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5184",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5184",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Stop the currently running project."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5216",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5216",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play the currently edited scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5217",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5217",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play a custom scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5229",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218/@MenuButton@5229",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Enable Movie Maker mode.\nThe project will run at stable FPS and the visual and audio output will be recorded to a video file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5273",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5273",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Add/Create a New Node."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5274",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5274",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Instantiate a scene file as a Node. Creates an inherited scene if no root node exists."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5330",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@MenuButton@5330",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra scene options."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6386",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6386",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to previous selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6387",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6387",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@6389",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@Button@6389",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Change Split Mode"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@6402",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6390/@MenuButton@6402",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Sort Files"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@118",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107/@Button@118",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "添加新场景。"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@130",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@MenuButton@130",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@160",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Button@160",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Toggle distraction-free mode."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Start",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Start",
+			"text": "START",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Options",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Options",
+			"text": "SETTINGS",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "OptionButton",
+			"disabled": false,
+			"node_name": "ResourceTypes",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/ResourceTypes",
+			"text": "AttributeData",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Reload",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Reload",
+			"text": "Reload",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "Undo",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Undo",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Undo"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "Redo",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Redo",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Redo"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Save",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Save",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Save All"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "AddRow",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Actions/AddRow",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Add New Resource"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7533",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7533",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "前往历史记录中上一个编辑的对象。\n右键单击以显示编辑对象的历史记录。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7544",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7544",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next edited object in history."
+		},
+		{
+			"button_pressed": false,
+			"class": "EditorObjectSelector",
+			"disabled": true,
+			"node_name": "@EditorObjectSelector@7560",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@EditorObjectSelector@7560",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@7572",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@MenuButton@7572",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra resource options."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": true,
+			"node_name": "@MenuButton@7663",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7651/@MenuButton@7663",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Manage object properties."
+		}
+	],
+	"visible_buttons_before_click": [
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5182",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5182",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Run the project's main scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5183",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5183",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Pause the running project's execution for debugging."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5184",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5184",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Stop the currently running project."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5216",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5216",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play the currently edited scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5217",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5217",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play a custom scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5229",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218/@MenuButton@5229",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Enable Movie Maker mode.\nThe project will run at stable FPS and the visual and audio output will be recorded to a video file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5273",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5273",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Add/Create a New Node."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5274",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5274",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Instantiate a scene file as a Node. Creates an inherited scene if no root node exists."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5330",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@MenuButton@5330",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra scene options."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6386",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6386",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to previous selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6387",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6387",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@6389",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@Button@6389",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Change Split Mode"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@6402",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6390/@MenuButton@6402",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Sort Files"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@118",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107/@Button@118",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "添加新场景。"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@130",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@MenuButton@130",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@160",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Button@160",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Toggle distraction-free mode."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Start",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Start",
+			"text": "START",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Options",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Options",
+			"text": "SETTINGS",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": true,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10230",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10230",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Ctrl+拖动：围绕轴心旋转选中节点。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10231",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10231",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Ctrl+拖放：使用吸附。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10232",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10232",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Ctrl+拖放：使用吸附。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10233",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10233",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Ctrl+拖放：使用吸附。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10234",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10234",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Alt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10236",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10236",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "在点击的位置显示可选择的节点列表。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10237",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10229/@HBoxContainer@10228/@Button@10237",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "左键+拖动：测量 3D 空间中两点之间的距离。\nShift + 鼠标左键 + 拖拽：显示组件尺寸测量值。\nAlt+鼠标右键：显示点击位置处所有节点的列表，包括已锁定的节点。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@10240",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10239/@Button@10240",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Lock selected node, preventing selection and movement."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@10242",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10239/@Button@10242",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Groups the selected node with its children. This selects the parent when any child node is clicked in 2D and 3D view."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10246",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10245/@Button@10246",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10247",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10245/@Button@10247",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10248",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10245/@Button@10248",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "When enabled, transforming a node will preserve the global transform of its children.\nThis also applies when editing transform properties in the Inspector."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10252",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10251/@HBoxContainer@10250/@Button@10252",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@10263",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10251/@HBoxContainer@10250/@MenuButton@10263",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Selection options."
+		},
+		{
+			"button_pressed": true,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10267",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10266/@HBoxContainer@10265/@Button@10267",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Toggle preview sunlight.\nIf a DirectionalLight3D node is added to the scene, preview sunlight is disabled."
+		},
+		{
+			"button_pressed": true,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10268",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10266/@HBoxContainer@10265/@Button@10268",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Toggle preview environment.\nIf a WorldEnvironment node is added to the scene, preview environment is disabled."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@10269",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@EditorToolbarGroup@10266/@HBoxContainer@10265/@Button@10269",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Edit Sun and Environment settings."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@10282",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10271/@MenuButton@10282",
+			"text": "Transform",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@10293",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@MarginContainer@10226/@HFlowContainer@10227/@HBoxContainer@10271/@MenuButton@10293",
+			"text": "View",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@10355",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/3D/@VBoxContainer@10225/@HSplitContainer@10327/@HSplitContainer@10329/@VSplitContainer@10331/@Node3DEditorViewportContainer@10338/@SplitContainer@10337/@SplitContainer@10335/@Node3DEditorViewport@10407/@Control@10342/@VBoxContainer@10343/@HBoxContainer@10344/@MenuButton@10355",
+			"text": "透视",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7533",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7533",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "前往历史记录中上一个编辑的对象。\n右键单击以显示编辑对象的历史记录。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7544",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7544",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next edited object in history."
+		},
+		{
+			"button_pressed": false,
+			"class": "EditorObjectSelector",
+			"disabled": true,
+			"node_name": "@EditorObjectSelector@7560",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@EditorObjectSelector@7560",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@7572",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@MenuButton@7572",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra resource options."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": true,
+			"node_name": "@MenuButton@7663",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7651/@MenuButton@7663",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Manage object properties."
+		}
+	],
+	"visible_buttons_before_switch": [
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5182",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5182",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Run the project's main scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5183",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5183",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Pause the running project's execution for debugging."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@5184",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5184",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Stop the currently running project."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5216",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5216",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play the currently edited scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5217",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@Button@5217",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Play a custom scene."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5229",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/@EditorTitleBar@17/@EditorRunBar@5230/@HBoxContainer@5178/@PanelContainer@5180/@HBoxContainer@5181/@PanelContainer@5218/@MenuButton@5229",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Enable Movie Maker mode.\nThe project will run at stable FPS and the visual and audio output will be recorded to a video file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5273",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5273",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Add/Create a New Node."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@5274",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@Button@5274",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Instantiate a scene file as a Node. Creates an inherited scene if no root node exists."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@5330",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftUR/Scene/@VBoxContainer@5272/@HBoxContainer@5275/@MenuButton@5330",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra scene options."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6386",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6386",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to previous selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@6387",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@HBoxContainer@6385/@Button@6387",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next selected folder/file."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@6389",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6384/@Button@6389",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Change Split Mode"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@6402",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitLeftR/DockSlotLeftBR/FileSystem/@VBoxContainer@6382/@VBoxContainer@6383/@HBoxContainer@6390/@MenuButton@6402",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Sort Files"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@118",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@TabBar@107/@Button@118",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "添加新场景。"
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@130",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@MenuButton@130",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "@Button@160",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorSceneTabs@134/@PanelContainer@104/@HBoxContainer@105/@Button@160",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Toggle distraction-free mode."
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Start",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Start",
+			"text": "START",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Options",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/2D/@VBoxContainer@9883/@VSplitContainer@9889/@HSplitContainer@9891/@HSplitContainer@9893/@Control@9894/@SubViewportContainer@9895/@SubViewport@9896/Main/UI/Menu/Actions/Options",
+			"text": "SETTINGS",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "OptionButton",
+			"disabled": false,
+			"node_name": "ResourceTypes",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/ResourceTypes",
+			"text": "AttributeData",
+			"toggle_mode": true,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Reload",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Reload",
+			"text": "Reload",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "Undo",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Undo",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Undo"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "Redo",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Redo",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Redo"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "Save",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Save",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Save All"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": false,
+			"node_name": "AddRow",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Actions/AddRow",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Add New Resource"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7533",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7533",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "前往历史记录中上一个编辑的对象。\n右键单击以显示编辑对象的历史记录。"
+		},
+		{
+			"button_pressed": false,
+			"class": "Button",
+			"disabled": true,
+			"node_name": "@Button@7544",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@HBoxContainer@7532/@Button@7544",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": "Go to next edited object in history."
+		},
+		{
+			"button_pressed": false,
+			"class": "EditorObjectSelector",
+			"disabled": true,
+			"node_name": "@EditorObjectSelector@7560",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@EditorObjectSelector@7560",
+			"text": "",
+			"toggle_mode": false,
+			"tooltip": ""
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": false,
+			"node_name": "@MenuButton@7572",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7531/@MenuButton@7572",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Extra resource options."
+		},
+		{
+			"button_pressed": false,
+			"class": "MenuButton",
+			"disabled": true,
+			"node_name": "@MenuButton@7663",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/DockVSplitRightL/DockSlotRightUL/Inspector/@VBoxContainer@7530/@HBoxContainer@7651/@MenuButton@7663",
+			"text": "",
+			"toggle_mode": true,
+			"tooltip": "Manage object properties."
+		}
+	],
+	"visible_texts_in_dock": [
+		{
+			"class": "Label",
+			"node_name": "Label",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Label",
+			"text": "Resource Type:"
+		},
+		{
+			"class": "OptionButton",
+			"node_name": "ResourceTypes",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/ResourceTypes",
+			"text": "AttributeData"
+		},
+		{
+			"class": "Button",
+			"node_name": "Reload",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Reload",
+			"text": "Reload"
+		},
+		{
+			"class": "Label",
+			"node_name": "Title",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Title",
+			"text": "Attribute Data"
+		},
+		{
+			"class": "Label",
+			"node_name": "Version",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Footer/Version",
+			"text": "Godot Resource Manager v0.1.0"
+		}
+	],
+	"visible_texts_in_dock_after_reload": [
+		{
+			"class": "Label",
+			"node_name": "Label",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Label",
+			"text": "Resource Type:"
+		},
+		{
+			"class": "OptionButton",
+			"node_name": "ResourceTypes",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/ResourceTypes",
+			"text": "ImpactSkill"
+		},
+		{
+			"class": "Button",
+			"node_name": "Reload",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/TopActions/Reload",
+			"text": "Reload"
+		},
+		{
+			"class": "Label",
+			"node_name": "Title",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Title",
+			"text": "Attribute Data"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22727",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22727",
+			"text": "Kind"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22728",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22728",
+			"text": "Base Damage"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22729",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22729",
+			"text": "Bleed Ticks"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22730",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22730",
+			"text": "Bleed Interval"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22731",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22731",
+			"text": "Bleed Damage"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22732",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22732",
+			"text": "Windup Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22733",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22733",
+			"text": "Dash Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22734",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22734",
+			"text": "Hit Stop Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22735",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22735",
+			"text": "Recovery Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22736",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22736",
+			"text": "Recoil Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22737",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22737",
+			"text": "Flash Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22738",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22738",
+			"text": "Fade Time"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22739",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22739",
+			"text": "Retreat Px"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22740",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22740",
+			"text": "Lunge Px"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22741",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22741",
+			"text": "Recoil Px"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22742",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22742",
+			"text": "Text Seconds"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22743",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22743",
+			"text": "Text Rise Px"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22744",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22744",
+			"text": "Text Color"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22745",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22745",
+			"text": "Text Size"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22746",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22746",
+			"text": "Hit Sound"
+		},
+		{
+			"class": "Label",
+			"node_name": "@Label@22747",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollHeader/ColumnHeaders/@Label@22747",
+			"text": "Sound Db"
+		},
+		{
+			"class": "OptionButton",
+			"node_name": "@OptionButton@22759",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollContents/Data/@HBoxContainer@22822/@OptionButton@22759",
+			"text": "Impact"
+		},
+		{
+			"class": "ColorPickerButton",
+			"node_name": "@ColorPickerButton@22808",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollContents/Data/@HBoxContainer@22822/@ColorPickerButton@22808",
+			"text": "text_color"
+		},
+		{
+			"class": "OptionButton",
+			"node_name": "@OptionButton@22837",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollContents/Data/@HBoxContainer@22900/@OptionButton@22837",
+			"text": "Slash"
+		},
+		{
+			"class": "ColorPickerButton",
+			"node_name": "@ColorPickerButton@22886",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Main/ScrollContents/Data/@HBoxContainer@22900/@ColorPickerButton@22886",
+			"text": "text_color"
+		},
+		{
+			"class": "Label",
+			"node_name": "Version",
+			"node_path": "/root/@EditorNode@21317/@Panel@14/@VBoxContainer@16/DockVSplitMain/DockHSplitMain/@VBoxContainer@38/DockVSplitCenter/@VSplitContainer@102/@VBoxContainer@103/@EditorMainScreen@166/@EditorDock@22716/ResourceEditor/EditorContainer/VBoxContainer/Footer/Version",
+			"text": "Godot Resource Manager v0.1.0"
+		}
+	]
+}

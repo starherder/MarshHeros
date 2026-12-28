@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 576.88 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 5060 Ti
+
+GodotGAS: Framework Initialized.
+[rm_acceptance_probe] report=D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/patched_exitcode/editor_probe_report_patched_exitcode.json target_ui_observed=true screenshot={ "ok": true, "error": 0, "width": 2560, "height": 1377, "path": "D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/patched_exitcode/editor_patched_exitcode.png" }
+GodotGAS: Framework Disabled.

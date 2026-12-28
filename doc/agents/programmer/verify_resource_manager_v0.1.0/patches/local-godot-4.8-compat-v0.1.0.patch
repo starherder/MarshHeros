@@ -1,0 +1,93 @@
+diff --git a/game/addons/resource_manager/resource_editor.gd b/game/addons/resource_manager/resource_editor.gd
+index f2fefb3..7f5145e 100644
+--- a/game/addons/resource_manager/resource_editor.gd
++++ b/game/addons/resource_manager/resource_editor.gd
+@@ -1,5 +1,7 @@
++# Local MarshHeros Godot 4.8 compatibility patch (not an upstream release).
++# Upstream baseline: v0.1.0, commit a1aff49f526566dfa7fd39c4511466be68b890bf.
+ @tool
+ extends PanelContainer
+ 
+ const ROW_MIN_HEIGHT := 24
+ const ROW_END_PADDING := 8
+@@ -33,16 +35,27 @@ var _resource_update_callbacks: Dictionary[Resource, Array]
+ @onready var _editor_container := %EditorContainer as Control
+ @onready var _save_indicator := %SavingIndicator as Control
+ @onready var _save_progress := %SavingProgress as ProgressBar
+ 
+ 
+ func _exit_tree() -> void:
+-	EditorInterface.get_inspector().property_edited.disconnect(_inspector_resource_edited)
++	var inspector := EditorInterface.get_inspector()
++	# Godot 4.8 may already have disconnected the inspector before teardown.
++	if inspector != null and inspector.property_edited.is_connected(_inspector_resource_edited):
++		inspector.property_edited.disconnect(_inspector_resource_edited)
+ 	for resource in _resource_update_callbacks:
++		if not is_instance_valid(resource):
++			continue
+ 		for callback: Callable in _resource_update_callbacks[resource]:
+-			resource.changed.disconnect(callback)
++			if callback.is_valid() and resource.changed.is_connected(callback):
++				resource.changed.disconnect(callback)
++	_resource_update_callbacks.clear()
++	# UndoRedo is manually managed; free it when this dock leaves the tree.
++	if is_instance_valid(_undo_redo):
++		_undo_redo.free()
++	_undo_redo = null
+ 
+ 
+ func _add_resource_update_callback(resource: Resource, callback: Callable) -> void:
+ 	if not _resource_update_callbacks.has(resource):
+ 		_resource_update_callbacks[resource] = []
+ 	_resource_update_callbacks[resource].append(callback)
+diff --git a/game/addons/resource_manager/resource_editor.gd.uid b/game/addons/resource_manager/resource_editor.gd.uid
+new file mode 100644
+--- /dev/null
++++ b/game/addons/resource_manager/resource_editor.gd.uid
+@@ -0,0 +1 @@
++uid://cr5w6w6hf4esl
+diff --git a/game/addons/resource_manager/resource_manager.gd b/game/addons/resource_manager/resource_manager.gd
+index ccbf7a0..9f6a38f 100644
+--- a/game/addons/resource_manager/resource_manager.gd
++++ b/game/addons/resource_manager/resource_manager.gd
+@@ -1,6 +1,8 @@
++# Local MarshHeros Godot 4.8 compatibility patch (not an upstream release).
++# Upstream baseline: v0.1.0, commit a1aff49f526566dfa7fd39c4511466be68b890bf.
+ @tool
+ extends EditorPlugin
+ class_name ResourceManagerPlugin
+ 
+ const SETTINGS_ONLY_INCLUDE_ALLOWED_DIRS := "addons/resource_manager/config/only_include_allowed_directories"
+ const SETTINGS_ALLOWED_DIRS := "addons/resource_manager/config/allowed_directories"
+@@ -84,14 +86,23 @@ func _setup_settings() -> void:
+ 			"hint_string": ",".join(PackedStringArray(FlagAbbreviations.keys().map(func(key: String) -> String: return key.capitalize())))
+ 		})
+ 	ProjectSettings.set_initial_value(SETTINGS_FLAG_FIELD_ABBREVIATION, FlagAbbreviations.NONE)
+ 
+ 
+ func _exit_tree() -> void:
+-	EditorInterface.get_editor_main_screen().remove_child(dock)
+-	dock.free()
++	if not is_instance_valid(dock):
++		return
++	var dock_parent := dock.get_parent()
++	if dock_parent != null and dock_parent.get_class() == "EditorDock":
++		# Godot 4.8 wraps legacy main-screen docks in an EditorDock it creates.
++		dock_parent.free()
++	else:
++		if dock_parent != null:
++			dock_parent.remove_child(dock)
++		dock.free()
++	dock = null
+ 
+ 
+ func _make_visible(visible):
+ 	dock.visible = visible
+ 
+ 
+diff --git a/game/addons/resource_manager/resource_manager.gd.uid b/game/addons/resource_manager/resource_manager.gd.uid
+new file mode 100644
+--- /dev/null
++++ b/game/addons/resource_manager/resource_manager.gd.uid
+@@ -0,0 +1 @@
++uid://daw7a5haf24s1

@@ -1,0 +1,62 @@
+﻿## main...origin/main
+ M README.md
+ M docs/agents/AGENTS.md
+ M docs/agents/artist/HAND_OVER.md
+ M docs/agents/artist/filelist.md
+ M docs/agents/assistant/HAND_OVER.md
+ M docs/agents/assistant/filelist.md
+ M docs/agents/audio/HAND_OVER.md
+ M docs/agents/audio/filelist.md
+ M docs/agents/designer/HAND_OVER.md
+ M docs/agents/designer/filelist.md
+ M docs/agents/producer/HAND_OVER.md
+ M docs/agents/producer/filelist.md
+ M docs/agents/producer/history.md
+ M docs/agents/programmer/HAND_OVER.md
+ M docs/agents/programmer/filelist.md
+ M docs/agents/test/HAND_OVER.md
+ M docs/agents/test/export_windows.ps1
+ M docs/agents/test/filelist.md
+ M docs/agents/test/verify_combat.gd
+ M docs/agents/test/verify_menu.gd
+ M docs/game-version.md
+ M game/config/impact.tres
+ M game/config/impact_skill.gd
+ M game/config/piece_stats.gd
+ M game/config/rogue_stats.tres
+ M game/config/soldier_stats.tres
+ M game/config/zh.po
+ M game/export_presets.cfg
+ M game/piece/combat_feedback.gd
+ M game/piece/combat_feedback.tscn
+ M game/piece/hit_flash.gdshader
+ M game/piece/soldier.gd
+ M game/piece/soldier.tscn
+ M game/project.godot
+?? .tmp-programmer-rm-patch48-v0.1.0/
+?? docs/agents/artist/work.v0.17.md
+?? docs/agents/assistant/playthrough_v017.gd
+?? docs/agents/assistant/resource_manager_acceptance_20261225/
+?? docs/agents/assistant/skills_v017.gif
+?? docs/agents/audio/render_slash.py
+?? docs/agents/audio/work.v0.17.md
+?? docs/agents/designer/work.v0.17.md
+?? docs/agents/producer/verify_gas_v017.gd
+?? docs/agents/producer/work.v0.17.md
+?? docs/agents/programmer/verify_resource_manager_v0.1.0/
+?? docs/agents/programmer/work.resource_manager_v0.1.0.md
+?? docs/agents/programmer/work.v0.17.md
+?? docs/agents/test/resource_manager_acceptance_20261225/
+?? docs/agents/test/v0.17/
+?? docs/agents/test/work.v0.17.md
+?? game/addons/GodotGAS/
+?? game/addons/resource_manager/
+?? game/audio/slash.wav
+?? game/audio/slash.wav.import
+?? game/config/godot_gas/
+?? game/config/slash.tres
+?? game/piece/combat_abilities.gd
+?? game/piece/combat_abilities.gd.uid
+?? game/piece/slash_arc.gd
+?? game/piece/slash_arc.gd.uid
+?? game/piece/slash_arc.tscn

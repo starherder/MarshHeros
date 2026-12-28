@@ -1,0 +1,6 @@
+﻿ADDED	addons/resource_manager/LICENSE.md
+ADDED	addons/resource_manager/plugin.cfg
+ADDED	addons/resource_manager/resource_editor.gd
+ADDED	addons/resource_manager/resource_editor.tscn
+ADDED	addons/resource_manager/resource_manager.gd
+CHANGED	project.godot

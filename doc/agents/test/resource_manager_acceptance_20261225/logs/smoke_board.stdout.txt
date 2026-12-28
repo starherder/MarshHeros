@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[verify_board] 草地 1655，森林 1830，湖泊 611
+[verify_board] PASS，4096 格，31 步，已返回主菜单

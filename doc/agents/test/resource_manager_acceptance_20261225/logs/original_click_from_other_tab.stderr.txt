@@ -1,0 +1,18 @@
+ERROR: Couldn't get editor setting: interface/editor/single_window_mode
+   at: _EDITOR_GET (compat\editor_settings.cpp:18)
+WARNING: res://addons/resource_manager/resource_editor.tscn:3 - ext_resource, invalid UID: uid://cr5w6w6hf4esl - using text path instead: res://addons/resource_manager/resource_editor.gd
+   at: load (scene/resources/resource_format_text.cpp:489)
+ERROR: Condition "child->data.parent != this" is true.
+   at: remove_child (scene/main/node.cpp:1751)
+   GDScript backtrace (most recent call first):
+       [0] _exit_tree (res://addons/resource_manager/resource_manager.gd:90)
+ERROR: Attempt to disconnect a nonexistent connection from '@EditorInspector@7857:<EditorInspector#502293099089>'. Signal: 'property_edited', callable: 'PanelContainer(resource_editor.gd)::_inspector_resource_edited'.
+   at: _disconnect (core/object/object.cpp:1709)
+   GDScript backtrace (most recent call first):
+       [0] _exit_tree (res://addons/resource_manager/resource_editor.gd:39)
+       [1] _exit_tree (res://addons/resource_manager/resource_manager.gd:91)
+While attempting to print an error, another error was printed:
+ERROR: Condition "p_image.is_null()" is true.
+   at: add_image (scene/gui/rich_text_label.cpp:4565)
+WARNING: 1 ObjectDB instance was leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2609)

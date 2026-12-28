@@ -1,0 +1,9 @@
+config_version=5
+
+[application]
+
+config/name="ResourceManager v0.1.0 Compatibility Probe"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/resource_manager/plugin.cfg", "res://addons/probe_observer/plugin.cfg")

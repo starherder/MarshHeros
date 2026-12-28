@@ -1,0 +1,9 @@
+# MarshHeros local Godot 4.8 compatibility build of ResourceManager v0.1.0.
+# Not an upstream release. Compare the first three and tscn with upstream v0.1.0 baseline.
+3c0a7c79d138a0bc0da550285937eafe6ff5ca0ec2cdb9398dc75fc12f40f52b  LICENSE.md
+9a061229773a65922a7f9403021356dfca11b8f2836db97c2fa716cd2d9f98cc  plugin.cfg
+dfb3d0f5e73b3953e905bd98fa8992a1e3e31bb97df8dd14c92236daaeac9d24  resource_editor.gd
+6254d0aebc6289d355f8f43f65ad53640ca1f58b88f6c862d725c24661286e56  resource_editor.gd.uid
+7619c1815f1949947bcf5d93f32da7c042fb725c50075f6a8d550f7397603d4c  resource_editor.tscn
+14434d648d7ba6807dc7bc7bc89737b01cf2e639234b8e62c805cbaf4ceec464  resource_manager.gd
+d667c8f04cdc72c6b3953addaf9c84631e6ed7ec700546cfd9019a51a950016d  resource_manager.gd.uid

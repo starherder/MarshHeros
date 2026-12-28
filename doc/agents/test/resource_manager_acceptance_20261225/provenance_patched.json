@@ -1,0 +1,67 @@
+﻿{
+    "verified_at":  "2026-12-25T12:03:30+08:00",
+    "upstream_repo":  "https://github.com/IMP1/godot-resource-manager",
+    "upstream_commit":  "a1aff49f526566dfa7fd39c4511466be68b890bf",
+    "upstream_tag":  "v0.1.0",
+    "patch_file":  "D:\\home\\github\\marsh-heros\\docs\\agents\\programmer\\verify_resource_manager_v0.1.0\\patches\\local-godot-4.8-compat-v0.1.0.patch",
+    "patch_sha256":  "bc83cad07a087b33e9876eb6a9714d170f17ec8bc809cee294e1a141d93f7e07",
+    "comparison":  "Candidate built by copying upstream v0.1.0 four plugin files + root LICENSE.md, applying the local patch; CRLF from Windows git apply normalized to LF to compare with delivered LF files.",
+    "candidate_matches_installed_after_lf_normalization":  true,
+    "extra_installed_files":  [
+
+                              ],
+    "missing_installed_files":  [
+
+                                ],
+    "files":  [
+                  {
+                      "file":  "LICENSE.md",
+                      "installed_bytes":  1058,
+                      "normalized_candidate_bytes":  1058,
+                      "sha256":  "3c0a7c79d138a0bc0da550285937eafe6ff5ca0ec2cdb9398dc75fc12f40f52b",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "plugin.cfg",
+                      "installed_bytes":  174,
+                      "normalized_candidate_bytes":  174,
+                      "sha256":  "9a061229773a65922a7f9403021356dfca11b8f2836db97c2fa716cd2d9f98cc",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "resource_editor.gd",
+                      "installed_bytes":  29302,
+                      "normalized_candidate_bytes":  29302,
+                      "sha256":  "dfb3d0f5e73b3953e905bd98fa8992a1e3e31bb97df8dd14c92236daaeac9d24",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "resource_editor.gd.uid",
+                      "installed_bytes":  20,
+                      "normalized_candidate_bytes":  20,
+                      "sha256":  "6254d0aebc6289d355f8f43f65ad53640ca1f58b88f6c862d725c24661286e56",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "resource_editor.tscn",
+                      "installed_bytes":  10377,
+                      "normalized_candidate_bytes":  10377,
+                      "sha256":  "7619c1815f1949947bcf5d93f32da7c042fb725c50075f6a8d550f7397603d4c",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "resource_manager.gd",
+                      "installed_bytes":  4483,
+                      "normalized_candidate_bytes":  4483,
+                      "sha256":  "14434d648d7ba6807dc7bc7bc89737b01cf2e639234b8e62c805cbaf4ceec464",
+                      "normalized_candidate_matches":  true
+                  },
+                  {
+                      "file":  "resource_manager.gd.uid",
+                      "installed_bytes":  20,
+                      "normalized_candidate_bytes":  20,
+                      "sha256":  "d667c8f04cdc72c6b3953addaf9c84631e6ed7ec700546cfd9019a51a950016d",
+                      "normalized_candidate_matches":  true
+                  }
+              ]
+}

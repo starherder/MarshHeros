@@ -1,0 +1,16 @@
+﻿--editor
+--path
+D:\home\github\marsh-heros\docs\agents\test\resource_manager_acceptance_20261225\isolated\game
+--rendering-driver
+opengl3
+--resolution
+1440x900
+--log-file
+D:\home\github\marsh-heros\docs\agents\test\resource_manager_acceptance_20261225\logs\original_click_from_other_tab.godot.log
+--
+--acceptance-out=D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/original_click_from_other_tab
+--acceptance-tag=click_from_other_tab
+--acceptance-wait-ms=12000
+--acceptance-expect-resource-manager=1
+--acceptance-reload-type=ImpactSkill
+--acceptance-expect-rows=2

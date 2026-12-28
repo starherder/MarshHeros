@@ -1,0 +1,4 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[verify_combat] 撞击 8 次，挥砍 8 次
+[verify_combat] PASS

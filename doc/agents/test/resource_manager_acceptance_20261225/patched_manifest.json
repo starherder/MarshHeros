@@ -1,0 +1,1601 @@
+﻿{
+    "captured_at":  "2026-12-25T12:03:43+08:00",
+    "source":  "D:\\home\\github\\marsh-heros\\game",
+    "excludes":  [
+                     ".godot"
+                 ],
+    "file_count":  318,
+    "total_bytes":  24585093,
+    "files":  [
+                  {
+                      "path":  "addons/GodotGAS/abilities/gameplay_ability.gd",
+                      "bytes":  12998,
+                      "sha256":  "9b4ca8cca283c7bf63c32d4ff6e8544133b64d2eca9d484a5eda45e2323329f3"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/abilities/gameplay_ability.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "a59b29be9f84ae183866ca40a5e7c4505a7d7cdd9d15bc079d06fc73f6217cd5"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_target_actor/gameplay_ability_target_actor.gd",
+                      "bytes":  1205,
+                      "sha256":  "89c750be616a03ceabf47f2508c4b493b5a1a8074e84806cf7e707f911d96d0e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_target_actor/gameplay_ability_target_actor.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "7f8b390fb44f5d534e6e90805ab7611a483beefc8caf4fc71a803392de495281"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task.gd",
+                      "bytes":  1830,
+                      "sha256":  "eda93ffbfdfabcf769790fd78acdaa075c0cd4d4d427d18451a19c97e15ae99b"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "cc7ee5629e39cd04d84a91cc9ce70a6c74f52676b402f8e610b468765f972f79"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_play_animation.gd",
+                      "bytes":  1160,
+                      "sha256":  "0d32583fb5825cd1b439f132490f0140a7de6091aef51e04c8bd8e2c529d7af3"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_play_animation.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "2497c90a07a20f1d80397fe8dfa911c531e3a7afb67c611b0cc8a77b4a191de1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_delay.gd",
+                      "bytes":  755,
+                      "sha256":  "8bf00686fb771b160a69f480313fecf419da71150b35e30cc33c71e1a2aefcdc"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_delay.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "4435c5d575d27a368a7880687166f0afd979734e9e49a002dde25afd7d994ac5"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_attribute.gd",
+                      "bytes":  967,
+                      "sha256":  "d8a4a4aad674a518e97a8bf8e48050bb960cdac1e476752c7c2b0e947ef0bdc8"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_attribute.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "7f30045db2b339a5f76d2136351ea04a2a4953c0eea9436b16ceb58e11e85935"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_event.gd",
+                      "bytes":  896,
+                      "sha256":  "8edc560c794e67041252c637b377f15f256abb6c8afd29533f995fda1e527271"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_event.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "a975a3e3831b16cf4509c97c52e9a9f15082a40c39a0e21ff0078b57c12a4bf1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_target_data.gd",
+                      "bytes":  1934,
+                      "sha256":  "f7b5cf23aad4ab33f0d76036bbf5898f456b8719d56cd52c6567e7c5488b15d1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/ability_tasks/ability_task_wait_for_target_data.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "55e0be7017196e76cd060b44223a45cd04579fa64e69b793696a3bedd1e8927f"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/attributes/attribute_data.gd",
+                      "bytes":  2630,
+                      "sha256":  "d21057889a89d787e5e00f374d2e0f75fcd78bbd5f393736e86976aeb6db4918"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/attributes/attribute_data.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "e8b525d65b3daf139873da06ecc1d0fe5ffa772672061783208068302a45f2a1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/attributes/attribute_set.gd",
+                      "bytes":  1044,
+                      "sha256":  "33c54d1267a6477cf502305cb9847291853843c5021958c911301287667c8a2a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/attributes/attribute_set.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "a3df3baef98ca1c2714cbe1a9892ab6d57746cc8de920910f44525051ab5af26"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/components/ability_system_component.gd",
+                      "bytes":  52595,
+                      "sha256":  "b04bf5812723fec80822e7c148bac67b281b2cac1dcc2749d1ed89802a6e8b9b"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/components/ability_system_component.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "ec6ca6f16aa9458b8db36497a38dbd66b3696d5852858119df3b4846e103600f"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_entry.gd",
+                      "bytes":  669,
+                      "sha256":  "e030cde5b00953dcbe2c2d33768c43741471ce86f26ffb3c9e783535a3e987a1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_entry.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "f1c24127d6bbe7c2b5b40f0e115bf15b09c5c26adb4ca99f38e84f0a15525325"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_notify.gd",
+                      "bytes":  2333,
+                      "sha256":  "12a7dfa52f55e8e07864ce0afce8355882f975be21c9fbc914db3ce6352f2505"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_notify.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "749511fff3eead93837cbc664cdb0741b8177cc637a2a4c79fd8a2f11960abfe"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_registry.gd",
+                      "bytes":  772,
+                      "sha256":  "0f0281e60f95ae84484b0a8452e7e420515a519ab3cd710f5bb76a52887b3e35"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/cues/gameplay_cue_registry.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "97a9ef68c1aadf2b1790f9319c2a2417c844636c3ef2a8b8091394187fc173ce"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/attribute_sets_tab.gd",
+                      "bytes":  27333,
+                      "sha256":  "2c16c154a8b055f088367fb1ddd9004e42d0ba4e4163d5ca6a5b009c27c791df"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/attribute_sets_tab.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "7801dff0086e60165c8dc22131c92f08a161518d255fa78835a2da67e8feb515"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/cue_manager_tab.gd",
+                      "bytes":  19478,
+                      "sha256":  "aa63da9ea9e47c92be8ca279d90f63ec6f2b2f4c1716faef1bcba552ba0e6ead"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/cue_manager_tab.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "a10fe0f4b9359c2ff1adb233a57e3dd08326adb544e7bff6a94f01f7afbf6757"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/tag_manager_tab.gd",
+                      "bytes":  10646,
+                      "sha256":  "2508ba677809df726feb88eb1711c49f7a575d8e3721874dad700e54cec1a3d7"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/dashboard_tabs/tag_manager_tab.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "54bb875a3a7c2034132fb2f81ed74de8fc89783c8eec8c8a4e4b3cd2ff7da9be"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/godot_gas_dashboard.tscn",
+                      "bytes":  97140,
+                      "sha256":  "2543228991b8febe88b975bd896bb17c8fd17dcee9dc99dca61e149fd2f61a18"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/styles/editor_panel_flat_style.tres",
+                      "bytes":  272,
+                      "sha256":  "cc467e5494b690509187f2582cee78dc3408d84880e2c169c2b2fb6398b96677"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/editor/styles/editor_panel_flat_style_dark.tres",
+                      "bytes":  272,
+                      "sha256":  "bf8db9d88cd4dcfc0ef5dd01b1a1d3c66ab22e8b130b2201ed7070730a27f7e4"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/active_gameplay_effect.gd",
+                      "bytes":  2310,
+                      "sha256":  "5181f8b4df9978a66188a695030077b5ff072fc911d2f464ceeb317188fa1127"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/active_gameplay_effect.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "499f728aa43f2bc8a44b3ac024afae8f3b23ac896fe6fc1279ee8b18cfbbb5bd"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect.gd",
+                      "bytes":  5581,
+                      "sha256":  "776f459863ea4c14fd732263bfc899c02a5088338c9dd82f1febd44aac17c386"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "b633bca6fbab22ec222fb56fd6221f6409e3acd8df62055998c08b16d9972893"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect_modifier.gd",
+                      "bytes":  3892,
+                      "sha256":  "9aedb4893daea352b91a2baadbb67e87dfe15b63ddabcec735e35333f3f2553d"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect_modifier.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "b634e60565adefced76e5367901115028b676f84433148708e818c39b3612840"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect_spec.gd",
+                      "bytes":  4381,
+                      "sha256":  "c700d2079ee135033a0c4d0fe8792bfc3db0fa8227881f0d94a0d96c769e2cbc"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_effect_spec.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "9666aea033ecc0b4940d576f969ef2dd3db9a35c56d82d58eda2b3e009438884"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_execution_calculation.gd",
+                      "bytes":  908,
+                      "sha256":  "1d5f517a1d4f81f4b26a275a1cfefcf458c7f91582199afc0db14746fba17793"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/effects/gameplay_execution_calculation.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "3f0844e3348a0fba353b07f6a1eaca663c9446659f7ca621a30985400d5ce2e2"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_editor_property.gd",
+                      "bytes":  12449,
+                      "sha256":  "3df926cebffde0094b9a4869a782a69d0dcdfb9136b0a7b2659f98d22c912ccb"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_editor_property.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "5d679b281fd2c7a878cc8614e91e666fa61547c5cb7f83a3ccfd49c50fb6aafd"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_generator.gd",
+                      "bytes":  2649,
+                      "sha256":  "020046f9462dc8cb065c261de92dea5397e1006657c7937d275047ffaef59803"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_generator.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "44a25e148c667f38223e4ace2f7498908d33ae436f06b3a5ff6d13b29600b28a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_inspector_plugin.gd",
+                      "bytes":  1622,
+                      "sha256":  "c1ad3d0d900b0d3f8267ea56d180380e659687b81e8aef4387e6c05a7992e0a7"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_inspector_plugin.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "ef11b9de734359cc38f8ee39fc5d3b6c484358c0d47e76088df4ac1aff7dc6dc"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_query.gd",
+                      "bytes":  2054,
+                      "sha256":  "58279940ea411cc48e8696e5a1bbbcdcc51208a231fc5b7dbb30abeb5fef29a0"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_query.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "25e41a0c80092472b62b76bd87c28982627e93cd0ccd3a4b32b89862d1481378"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_registry.gd",
+                      "bytes":  5372,
+                      "sha256":  "31373691ae99a445c1855ba92913fe0cde36f3b58cbf9dc6ad77e58141361964"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/gameplay_tag/gameplay_tag_registry.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "9a152bc13ce93381149a2fd4374a5dc603b96b5f1183f6d195d1fce55a8c5991"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/godot_gas_plugin.gd",
+                      "bytes":  3102,
+                      "sha256":  "afd1c3e163c2baa755f73dc63bee3b0cb5e4011857359750a0c89ed6abf6eef0"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/godot_gas_plugin.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "9c4768d5c358445c61a48389e973e7ac56ed70e751aed05ddace162e1cb62322"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas.svg",
+                      "bytes":  2708,
+                      "sha256":  "6c4b665e40ee963e1b1204047948ffd9211c054be92b54f6d96ef6466e5a9e8e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas.svg.import",
+                      "bytes":  1181,
+                      "sha256":  "adcd8d37a4ff8878ce0a22901eacf1c4ebadbb577622317d8f0cbd4289e0810e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_asc.svg",
+                      "bytes":  2757,
+                      "sha256":  "949b5ea7834791328d878cda54420580ba44e4c4c727f7bd46f73c27599f17e0"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_asc.svg.import",
+                      "bytes":  1194,
+                      "sha256":  "5d7a25ad91ed396f1e7775cdf9e2961f87e137d6c417091c08a66dfcd38c5fc9"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_attributes.svg",
+                      "bytes":  1547,
+                      "sha256":  "d5f5677a25976d59b83763968311b5844505c00cea091616d5a3e88124f819dd"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_attributes.svg.import",
+                      "bytes":  1214,
+                      "sha256":  "744211c356d9e121e65685506902276acf7bcea5b13e183abd156dcba070235c"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_cues.svg",
+                      "bytes":  817,
+                      "sha256":  "0f6c7971f6f3ee05d5f42ca3bca30463bb594e1dc090f9d085a9c52fc5c120d3"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_cues.svg.import",
+                      "bytes":  1195,
+                      "sha256":  "46a5c9bb7c7e213e57e32dd8993337ae04654ebede9b82b97e02436e8c639fea"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_bolt.svg",
+                      "bytes":  904,
+                      "sha256":  "739656d50b5be07210fd758ee1f20e9a7582c3e265a4eb842f57bd580d255be1"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_bolt.svg.import",
+                      "bytes":  1211,
+                      "sha256":  "9419aa26318c0dd5057db753eb44ef58ed7c00bf89d451d2296e3e60adf36641"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_edit.svg",
+                      "bytes":  3907,
+                      "sha256":  "f8b40b3cb49a11ac250ad9fb519b4202e82225248a5630830e46e8471adca8fb"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_edit.svg.import",
+                      "bytes":  1210,
+                      "sha256":  "adc508277a0ec84a5e808bb6a80fe69b41d7aeb4b58beb69f6ddf8a3c2e3b317"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart.svg",
+                      "bytes":  1177,
+                      "sha256":  "99cee010a63f9606932e1a008ed954ea6a71fdc791567bf345b9476e5116dc78"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart.svg.import",
+                      "bytes":  1214,
+                      "sha256":  "e0f36bdaf6866243b9627e9dc334caae76335c1b48b73ca2ce3ac0b0260601e2"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart_blue.svg",
+                      "bytes":  1177,
+                      "sha256":  "bc673faf8dcb626aa5d0b2fe1a9ce9f623110fe3d4a52a7291ccaa28634d752e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart_blue.svg.import",
+                      "bytes":  1230,
+                      "sha256":  "8cc0585613bb3553b8cd2746b62f432b8c225ca85eda8154d8331ad0afa64ea8"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart_yellow.svg",
+                      "bytes":  1174,
+                      "sha256":  "4bf23bf7d3a90783783b7f357e0e28b28fd04b0c203c9a8fb3d9474fbb866b22"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_heart_yellow.svg.import",
+                      "bytes":  1236,
+                      "sha256":  "fef7259005f368d01105faa48a6f4e81eed5ea9cd1b08f7a34bea813f49c7d7b"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_shield.svg",
+                      "bytes":  3328,
+                      "sha256":  "94afd3c3348161383eb051d59d48638d284de6a6028b2053828c51e4d0bfe417"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_shield.svg.import",
+                      "bytes":  1217,
+                      "sha256":  "943533a5ce46116a79944fb08630c5f57b236ce9015720a752e18aa4d71b87eb"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_star.svg",
+                      "bytes":  2640,
+                      "sha256":  "77b9e71f2a0356c8880c020ebc4b849dff85633188c3d99a5e8ade03223bb87a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_star.svg.import",
+                      "bytes":  1212,
+                      "sha256":  "ccde89a33b024fb3e37defb0c913b407bee90035682591101c05274e92bbf85e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_sword.svg",
+                      "bytes":  2346,
+                      "sha256":  "e3c3b8d31b747b5228c036081046475f2ad3bc5ef3361075376b3c4447374f4a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_icon_sword.svg.import",
+                      "bytes":  1215,
+                      "sha256":  "2faeba3000dd0233a857fabb194cfd0cd3be04ef9f6b3d88ace91b8a7bf0d6d8"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_tags.svg",
+                      "bytes":  767,
+                      "sha256":  "f8389f2b36b982526b732bf46cf6940a42e8121b83fa67cc4473068377f35330"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/icons/godot_gas_tags.svg.import",
+                      "bytes":  1196,
+                      "sha256":  "4264dde4571b2899bf0c3be35af5664e853ad0c17583cc3781cbaef57d4728a7"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/LICENSE",
+                      "bytes":  1095,
+                      "sha256":  "ec218a3d566f8a78eb858d076548e4754b2b1f9731d480e8c973ae72fe3244d8"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/managers/gameplay_cue_manager.gd",
+                      "bytes":  4840,
+                      "sha256":  "d8101e7db892cb6cf52c0c3d4876e02c32fb9775d27a4ed00e10c6db9c7cf87a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/managers/gameplay_cue_manager.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "af6c9705ec144cf75d7abd217764e543998efe21c395e237e909f7b4728d104f"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/plugin.cfg",
+                      "bytes":  176,
+                      "sha256":  "1474b33ed399a2b8cb457a13abc2f2c198769534345c2b2300b2bd8c69893591"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/target_data/gameplay_ability_target_data.gd",
+                      "bytes":  3068,
+                      "sha256":  "3bee55628f8a8cfcf777fcc1312715aca81948f6c35dd87ee5863b4901096c40"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/target_data/gameplay_ability_target_data.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "18589398da3f7981e8caeb54b3702ae8bf9798651dcf9230bef0df043536cd5c"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/target_data/gameplay_effect_context.gd",
+                      "bytes":  1454,
+                      "sha256":  "d096da3ce73f86853d4d3471330c34d5d9d50e60ae717bac9307fdd5cec71b5a"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/target_data/gameplay_effect_context.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "9982de8dd264f5104deb6574a9bbf822ddb436d3570cadd36dd43fc28025ef88"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/utilities/project_settings.gd",
+                      "bytes":  9516,
+                      "sha256":  "b5dab5a0d2dd28eec9b8c8d6c455f8458a75d29c05297aaab4814a9575adbb34"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/utilities/project_settings.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "0ebfde53fe0f9191506dc86f02dcfde575e67d70083a26bf732a6e62168a569e"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/utilities/runtime_debugger/gas_runtime_debugger.gd",
+                      "bytes":  18420,
+                      "sha256":  "61aba78d450025953ff16c2efaa2f5cda84593c5284ada951e2911051e741647"
+                  },
+                  {
+                      "path":  "addons/GodotGAS/utilities/runtime_debugger/gas_runtime_debugger.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "6ee9a16a3f0d995ace1a75a604bbbf44f65f5af213d24af4f069904dd48f198f"
+                  },
+                  {
+                      "path":  "addons/limboai/bin/~liblimboai.windows.editor.x86_64.dll~RF1da8c9f7.TMP",
+                      "bytes":  4315648,
+                      "sha256":  "3dca36850e9146614235584f9935de150267efefabe30aabb41787e54ad2e62d"
+                  },
+                  {
+                      "path":  "addons/limboai/bin/liblimboai.windows.editor.x86_64.dll",
+                      "bytes":  4315648,
+                      "sha256":  "3dca36850e9146614235584f9935de150267efefabe30aabb41787e54ad2e62d"
+                  },
+                  {
+                      "path":  "addons/limboai/bin/liblimboai.windows.template_release.x86_64.dll",
+                      "bytes":  3010560,
+                      "sha256":  "be31c95d49c87c9b6a2e3f064790239da420649f97703998f79445e089118f42"
+                  },
+                  {
+                      "path":  "addons/limboai/bin/limboai.gdextension",
+                      "bytes":  4311,
+                      "sha256":  "9ea68485f05ae66a97aa24a134bcc5a770fa2a3c8bdae3f33a8e040d3e854b9b"
+                  },
+                  {
+                      "path":  "addons/limboai/bin/limboai.gdextension.uid",
+                      "bytes":  19,
+                      "sha256":  "85652fd1d1f7b5fcc41a137f84713ad291bc45d1c077801beb8a3c7030151072"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BehaviorTree.svg",
+                      "bytes":  225,
+                      "sha256":  "e020e485afc173511b3d8647e715014ceb5ddbc0d4c4ee24eda3d98aeb676e8d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BehaviorTree.svg.import",
+                      "bytes":  1189,
+                      "sha256":  "69e6766a2f1c5bcea7578c64786e51b1a7aee648e03a6e9005592376dfe640c6"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BehaviorTreeView.svg",
+                      "bytes":  556,
+                      "sha256":  "8008acc6183d763b731ad8fda2e1edfbd0a3f8b800bfa2196336ed7b9acdf72e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BehaviorTreeView.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "176aa8cfcc39d9cd30e13afa62459536437d8d0f0847b81032c472b2d569a5ff"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BlackboardPlan.svg",
+                      "bytes":  686,
+                      "sha256":  "dec782c6014739bb72f6c9533e2faaff73f1efca5e4030893aac747b076fd897"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BlackboardPlan.svg.import",
+                      "bytes":  1195,
+                      "sha256":  "d114a2b00f0c1dbcde3e6c3ff8b1a3a9dd10f4f80ccbbabb8fd71e1c273050ab"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAction.svg",
+                      "bytes":  281,
+                      "sha256":  "5d47249ea1f0a61d71c61d910f1bedb577840f7788d38eab7ba9bbafceec3d59"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAction.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "c667f18248dbe730b37efccfe5c0b42accb38a486d417a537ae7cf749a67306d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAlwaysFail.svg",
+                      "bytes":  242,
+                      "sha256":  "2bda450b498b29e11f8b8e1c097bd1a67a05ecd41734bf03b75b1ec337de03ad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAlwaysFail.svg.import",
+                      "bytes":  1189,
+                      "sha256":  "9ca6120312e66d52c76a393306f83f70b8299de31281f4be0299d7f670146fb6"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAlwaysSucceed.svg",
+                      "bytes":  265,
+                      "sha256":  "257ef5d753b6e3d973a56f84a9b49f67a260555dd9eccd1931690c0127f1725e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAlwaysSucceed.svg.import",
+                      "bytes":  1197,
+                      "sha256":  "aff1462c60876485bbb466b2942962298ab43329b6abfaf7c9d4fdb5c6643ca6"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAwaitAnimation.svg",
+                      "bytes":  710,
+                      "sha256":  "8119166b8d243ccc31437c567dfd256b585fa97789742a6bf0753ad0fa63ba39"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTAwaitAnimation.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "8f35f9ea4ad6c34721f3467f6e69601c68eb16877e0695f175e62dba3cce4d14"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCallMethod.svg",
+                      "bytes":  524,
+                      "sha256":  "5e7bdd71517d70cc5420af81192c2c3fe539b23b83efe1c456b0a08ec33e0e0c"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCallMethod.svg.import",
+                      "bytes":  1189,
+                      "sha256":  "5c8836a5c9d007cae9330ac893e326aed895bada95ab1c94fcb6b339c5f9884d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckAgentProperty.svg",
+                      "bytes":  594,
+                      "sha256":  "f53d7f34646786d43ece3f47925bf4379a3e5b8d06d755bd368a7e41f7df6c74"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckAgentProperty.svg.import",
+                      "bytes":  1213,
+                      "sha256":  "7fd9bd81979460c9a37d70df6474f487ab396a1ac789a9c9875cb1eded29d031"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckTrigger.svg",
+                      "bytes":  561,
+                      "sha256":  "d6897c829b0d02b3e903910335dad9993a756517380cb7862503de4765484e2d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckTrigger.svg.import",
+                      "bytes":  1195,
+                      "sha256":  "2306bf02e99cb9b0b1b6338943254ace5c27aae2f55a67ce17e63d2c7023a293"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckVar.svg",
+                      "bytes":  603,
+                      "sha256":  "e10ba8c356f2ab83a8f5097ab5776b21bd61fd5fe0c8799fa0e3c3d0525a93ef"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCheckVar.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "29ade2321f4ab487b97b02f4cca67f5fcc27db890fdb56f26af3f906ae5a648b"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTComment.svg",
+                      "bytes":  364,
+                      "sha256":  "34908fbec35dafe90f9b98e4b695507b2979396dd9838fb66ba947b749da483e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTComment.svg.import",
+                      "bytes":  1179,
+                      "sha256":  "4a1de87070f01751667a559584f25f23fa5ce0710af6cccd9971f818c59d5079"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCondition.svg",
+                      "bytes":  487,
+                      "sha256":  "2edf72c55afd83b689f7b7ec9ef764eb02f8937d5f2a5aae8e62fcc72e9827dd"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCondition.svg.import",
+                      "bytes":  1186,
+                      "sha256":  "7772942cb7a38065c1d9d6dd98188ea0f3dc078ea7e6439b2ee1ec0c5f8d99c7"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTConsolePrint.svg",
+                      "bytes":  600,
+                      "sha256":  "aa47753f47dd34eb8da23475767714dee78b56c3b7013c9183a60f8c2139c11f"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTConsolePrint.svg.import",
+                      "bytes":  1194,
+                      "sha256":  "ff027f6398d6787e7396f7bcbfb2db58ba64327ace2105b571e64e5bb419acb1"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCooldown.svg",
+                      "bytes":  421,
+                      "sha256":  "c0046aa5d70909df613b49929a2313b6f52ab78fab6bca23233653ceb114c4df"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTCooldown.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "a1ee7aa713ab76b2eb2e2d01c6ad98071b2b7da48824d6ab4d20cd558fb26ca2"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDecorator.svg",
+                      "bytes":  268,
+                      "sha256":  "4ebcf16697cf8354ae6ce75f401b2189fc0ec7a16bb8d023479448f32d6f42be"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDecorator.svg.import",
+                      "bytes":  1186,
+                      "sha256":  "a32eb6f801489ebff0f1dabe20449603e5e5471bb1429e592af357f120269c94"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDelay.svg",
+                      "bytes":  421,
+                      "sha256":  "c0046aa5d70909df613b49929a2313b6f52ab78fab6bca23233653ceb114c4df"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDelay.svg.import",
+                      "bytes":  1174,
+                      "sha256":  "319a0da7de068a4a7952fb20195a994648fac3f57dc39716ee62c999a4e0f512"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDynamicSelector.svg",
+                      "bytes":  661,
+                      "sha256":  "ee22dc455b4db6744033c2675629dfc590b7c2df40ac88a218e2a28bd66fdfd9"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDynamicSelector.svg.import",
+                      "bytes":  1204,
+                      "sha256":  "4d3569127ec41c90fc90947eefa25df19aa4b50d285213a94491ddad0968246e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDynamicSequence.svg",
+                      "bytes":  296,
+                      "sha256":  "53bd04771cd04766d28f17ec0c4fa61431dae1bbc064fe52df3e3ad2357793e7"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTDynamicSequence.svg.import",
+                      "bytes":  1204,
+                      "sha256":  "484d0b2882c319019d4fb1d97a94af7291d4fcc851e0ae8eaa69f7549dd1fcfb"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTEvaluateExpression.svg",
+                      "bytes":  621,
+                      "sha256":  "f40482e50144761e7741a33db4510b9b889d81c8d4216e4af643e84f892ef81a"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTEvaluateExpression.svg.import",
+                      "bytes":  1213,
+                      "sha256":  "b390c05817e8d3d8f665c4081b67549d200e545e76dfee2a235cbb9f5bf09eaa"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTFail.svg",
+                      "bytes":  242,
+                      "sha256":  "2bda450b498b29e11f8b8e1c097bd1a67a05ecd41734bf03b75b1ec337de03ad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTFail.svg.import",
+                      "bytes":  1171,
+                      "sha256":  "c7341de85f564e9feb351272467e5d6eb7560ca1cb5a9c839a29fe0a3fa382b9"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTForEach.svg",
+                      "bytes":  313,
+                      "sha256":  "2c92ff2e5837357de0a4869f69fe8b5120001aadabcbfe229ee070f4651608b5"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTForEach.svg.import",
+                      "bytes":  1180,
+                      "sha256":  "be61b09a36ccf0c6f1f479968b979ceca568ae6f4522fe5568968f376a8ec245"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTInvert.svg",
+                      "bytes":  230,
+                      "sha256":  "4e3e706f1d0fd9cd7625c82617451d441028d35090ef5bd09255fec3ff295b05"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTInvert.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "28caff6111585df80eb49c1c1f7f8fe24e85f7ff695aa0b7eb79e887c28e10dd"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTNewScope.svg",
+                      "bytes":  503,
+                      "sha256":  "a104005afb8440f6a891aa75c9289a52f117de0c4acb80947ce9324faadd7cad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTNewScope.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "6ba97dc5b716b17936f40db23edbe44d1b318febe15fa1fd41c03d999404a493"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTParallel.svg",
+                      "bytes":  415,
+                      "sha256":  "4c889298879ba9f2e989cb4616df3ce8521586ce1a4ffef701476f765471a1fa"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTParallel.svg.import",
+                      "bytes":  1182,
+                      "sha256":  "47cdeaa942ac5e03deb8bff36c93ab84688ad89322db1450c820c1423d401305"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPauseAnimation.svg",
+                      "bytes":  368,
+                      "sha256":  "d41a4f1b40316fba2a54c5aa3ae072b5eb7215fa76b5a80bb0dacb67fe85a900"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPauseAnimation.svg.import",
+                      "bytes":  1200,
+                      "sha256":  "cdfa879d30c6a127c9e0c48f171c66ebe1ae92f99bd6b5741eba454b9f9d57ef"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPlayAnimation.svg",
+                      "bytes":  368,
+                      "sha256":  "75cc3e60f3a854800f4210422e5c6e162f711b0fe56acdbe7ce7d19971073cde"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPlayAnimation.svg.import",
+                      "bytes":  1198,
+                      "sha256":  "6c58b7a83872f72b34e332b2d9f028599a699bc13dd5a146a27e8dd7ef43765b"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPlayer.svg",
+                      "bytes":  301,
+                      "sha256":  "44b7fc7a0f81e730bda1523f012f251d217c1d1370fd09cb293a4a86bd2aa889"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTPlayer.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "e6ddccb5c704a0d08d076c81f45321a9aba0eddea490adb1972556da7b1d6ee2"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTProbability.svg",
+                      "bytes":  686,
+                      "sha256":  "5f4d6491c58dc273f488ef71cea9fb2d0580571b0b6b28dbb9aff61e249a2ad3"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTProbability.svg.import",
+                      "bytes":  1192,
+                      "sha256":  "5fed42c2bfb9d1cf108873b87a89be8d084b40b87371a2e561ae6820f0589a12"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTProbabilitySelector.svg",
+                      "bytes":  747,
+                      "sha256":  "31a2f1d76c81e597d365b675ca8778bcf8a6bcff9184fb9fadae6eec5f6ded70"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTProbabilitySelector.svg.import",
+                      "bytes":  1216,
+                      "sha256":  "1dcbf378dac23b931e7e76b2498b472bd71cc67d46fa3e163146fdddbd680e86"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomSelector.svg",
+                      "bytes":  750,
+                      "sha256":  "807fd6120dd74bd2ea89c568d464e495293c77dbb3300e975757ec9838d1533f"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomSelector.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "81bbc20f853a23a76de5e36f886b9f95678454d28df955bbda4c1e0ed1126168"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomSequence.svg",
+                      "bytes":  377,
+                      "sha256":  "c26f9e3a33db4b70359aabfa745e7a0afff9499a0b6c6fae9e92d888325b77ad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomSequence.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "25862976effadc68bdad194ab1d5454e4d96618c2861d561c8193571346d43e5"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomWait.svg",
+                      "bytes":  421,
+                      "sha256":  "ef7e0408c99a08f5b5bd07f1ff7c2418a9bfe7c2c57d3b9d4919429f0aa11ce3"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRandomWait.svg.import",
+                      "bytes":  1188,
+                      "sha256":  "91a26a35f5892b8512346b9d8941aa3d89aca390fce9190be22ebbaefb1215e6"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeat.svg",
+                      "bytes":  561,
+                      "sha256":  "f012386c3caa191fc063812a58d6e932c1be001a48cdb89ec6bbc9f17f961224"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeat.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "fcf6711242fc90fc39102beae952295a9df2531247fb35dc8f0134e17bd05fae"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeatUntilFailure.svg",
+                      "bytes":  561,
+                      "sha256":  "3f46bc229fc74773a72caa24b84734f9b983601449f78472d7b69372f1daca5c"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeatUntilFailure.svg.import",
+                      "bytes":  1212,
+                      "sha256":  "2220ba804eb68317051fe7462a0b127b3bfb1a10832fa696264cb316fb1c8572"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeatUntilSuccess.svg",
+                      "bytes":  561,
+                      "sha256":  "8761b6c2173cc74d09daf5d7a503096de4fa0bd49fa00f79579c705c2e9848da"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRepeatUntilSuccess.svg.import",
+                      "bytes":  1213,
+                      "sha256":  "51e83c4caecc474ecb4e3a24406bb0276c082391fdcd2d4391939c5bee825403"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRunLimit.svg",
+                      "bytes":  520,
+                      "sha256":  "36c13503eba9430b6333a856e276ab733ebea07c93a4aa1c8233a8ab0beba1ce"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTRunLimit.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "6b06fdb235cbc4ac484bf45421ed03d974c5a563069b751591c115c0030436ab"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSelector.svg",
+                      "bytes":  449,
+                      "sha256":  "6a0a9a52b04e511f86093137f1576c0ab3f041ebd0ac42ba99e4c94447d7c3c7"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSelector.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "09b04657f2fdd1e289b87b0d3ffac92ed1c897b9867f2dc5f56b790a4d404eac"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSequence.svg",
+                      "bytes":  215,
+                      "sha256":  "79a748044dcb03d7d7e51a5cc6e9dd8ca2ee51725794ce591747c4825b5a1495"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSequence.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "82f7b024d301f8ddaeb049ed9d0e8f66b6fe9a591a20dd5f39fc77515eba7142"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSetAgentProperty.svg",
+                      "bytes":  392,
+                      "sha256":  "ecae28420d9eb603e09247d845b93005c545fbb1b88af79bbb35656ebc3baa71"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSetAgentProperty.svg.import",
+                      "bytes":  1206,
+                      "sha256":  "a8b776c9c0f19811954e6f5c2bd7ba3d6c43c34ec06b99d51ed97c1e2f1d4b7f"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSetVar.svg",
+                      "bytes":  510,
+                      "sha256":  "88ed587f462cf7e3d2be631cf2f942d8188d4c94190ac2702507ecaadcd0bbe2"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSetVar.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "f66065c159ede5d3b5fd901d3d99f2977a670c8d4cea8bf4a870ad7715711161"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTState.svg",
+                      "bytes":  301,
+                      "sha256":  "44b7fc7a0f81e730bda1523f012f251d217c1d1370fd09cb293a4a86bd2aa889"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTState.svg.import",
+                      "bytes":  1174,
+                      "sha256":  "9b89bd993c228c501fb597f46ac206302467f4d66ff114a333b7f98820c21ac2"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTStopAnimation.svg",
+                      "bytes":  344,
+                      "sha256":  "b3f5149c376dcae633b4e00760b46dac98ea863ef09d043385168c0249e374fc"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTStopAnimation.svg.import",
+                      "bytes":  1198,
+                      "sha256":  "8464e71a0237dcb39fc5aa3c498b9971968228b7dae07e404989755e3b0ce6b8"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSubtree.svg",
+                      "bytes":  225,
+                      "sha256":  "e020e485afc173511b3d8647e715014ceb5ddbc0d4c4ee24eda3d98aeb676e8d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTSubtree.svg.import",
+                      "bytes":  1180,
+                      "sha256":  "9ba90281874b679aaef0571b7cbbfb3bd717d43a13632b2743e98ad78c80f77e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTTimeLimit.svg",
+                      "bytes":  421,
+                      "sha256":  "c0046aa5d70909df613b49929a2313b6f52ab78fab6bca23233653ceb114c4df"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTTimeLimit.svg.import",
+                      "bytes":  1186,
+                      "sha256":  "138dbd8575d1b6af59e54c41a0f3ebfedab9a80673e02569e1e04a0ece22f461"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTWait.svg",
+                      "bytes":  421,
+                      "sha256":  "ef7e0408c99a08f5b5bd07f1ff7c2418a9bfe7c2c57d3b9d4919429f0aa11ce3"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTWait.svg.import",
+                      "bytes":  1171,
+                      "sha256":  "83f03c3903c206df7c987f042e27b9217706abd9723a97aea82e39ca26c828ca"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTWaitTicks.svg",
+                      "bytes":  421,
+                      "sha256":  "ef7e0408c99a08f5b5bd07f1ff7c2418a9bfe7c2c57d3b9d4919429f0aa11ce3"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/BTWaitTicks.svg.import",
+                      "bytes":  1185,
+                      "sha256":  "74e3df88d4a00f968cc9238bae30394ef7712a3d2d385a1a73ec42d1ca02a684"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboAI.svg",
+                      "bytes":  776,
+                      "sha256":  "fbc1a1895ba928e31156365bdf6193f522e8c62ce4eb74c8f7181bce23d5b87e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboAI.svg.import",
+                      "bytes":  1174,
+                      "sha256":  "17b94dbea265613870e6df7b3b6b1210474dbb1baeb20668115ed09893ac7b76"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboDeselectAll.svg",
+                      "bytes":  713,
+                      "sha256":  "bce3d966aac4b9ece174c4641911de58b95908272f448b902ad3a9e3c5cf55fa"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboDeselectAll.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "5bf3361dd86a9edafff92138841998af3979c3e6d9c4f662b210bb39b3b3961b"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboEditBlackboard.svg",
+                      "bytes":  686,
+                      "sha256":  "134556c0da98ecc5230363e02b7e1ee4d48d595c647b7599b4234beea435ec30"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboEditBlackboard.svg.import",
+                      "bytes":  1210,
+                      "sha256":  "c8e57324cc3002ad44cdc47ec880bd913ad40764c379a8d1bbc351c1ac5918e5"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraBlackboard.svg",
+                      "bytes":  510,
+                      "sha256":  "88ed587f462cf7e3d2be631cf2f942d8188d4c94190ac2702507ecaadcd0bbe2"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraBlackboard.svg.import",
+                      "bytes":  1213,
+                      "sha256":  "d94fc9f8bacb671af44e8bbcbd89da538e09ece09a39c37454352c3a219d10c0"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraClock.svg",
+                      "bytes":  951,
+                      "sha256":  "7b7409d0029b8db9ffb8699bdb60811542393b71cfd45edd1825b01e185ac01a"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraClock.svg.import",
+                      "bytes":  1198,
+                      "sha256":  "b9ad2a21fa8c891df9bc0a5cfcfa061597ec36d8a29ab7044ca3fc1d3b199fad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtractSubtree.svg",
+                      "bytes":  546,
+                      "sha256":  "ef520e6adf26e7b46e106010ffaedfc03c0290b0bb744f6a817c4e3c8229f2b5"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtractSubtree.svg.import",
+                      "bytes":  1210,
+                      "sha256":  "95906bc35baa2e0974748996292b57b6bd9474f0dd11ef9437ba3dc3df22247d"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraVariable.svg",
+                      "bytes":  565,
+                      "sha256":  "40440d093be7cd50b571f04f8098452ac02d0f4e48e6345e2fffec58f0074f17"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboExtraVariable.svg.import",
+                      "bytes":  1207,
+                      "sha256":  "47fecd230b24ac791c5fddf6226e9418083ae331d474839e82506232ca1671c1"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboHSM.svg",
+                      "bytes":  375,
+                      "sha256":  "02af1b87bc21486f4c9eacb7c728375d1cffdfd05c827f1ded11ed859ad26602"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboHSM.svg.import",
+                      "bytes":  1177,
+                      "sha256":  "e37657012db4660c93041518e8db71df5da30ba9b5b5b86b502de3af7b6c10d4"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboPercent.svg",
+                      "bytes":  686,
+                      "sha256":  "ae27ffb42bf56d2d0fbb3814440b9691d44171e5ebd712c1e14ce4d953b2f8d1"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboPercent.svg.import",
+                      "bytes":  1188,
+                      "sha256":  "11419051d90766a438a73d63cf0d25530e720b2122ce5450a8a51104f5840747"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboSelectAll.svg",
+                      "bytes":  832,
+                      "sha256":  "71403cd70ed7586f0f1cd37de23f50b5698ae826d1b11fa1cb0cd592567c476c"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboSelectAll.svg.import",
+                      "bytes":  1194,
+                      "sha256":  "2d0cb43b45abacc796788640b821acac75001b15c0c8e4d5b556db6220199237"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboState.svg",
+                      "bytes":  141,
+                      "sha256":  "92a9d6b1df412852395747cdfd189a548ab2208d0241cbc70ad0b1ecdcee0208"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboState.svg.import",
+                      "bytes":  1183,
+                      "sha256":  "0f5277dc732a8225baf40a12ca57b0926c8609f1df80b42b00f4d7e9db55f24a"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarAdd.svg",
+                      "bytes":  606,
+                      "sha256":  "eeb166d249b84daa632d1fe5feb3f961a7cc18ccaf12099160c41fe0d20139ad"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarAdd.svg.import",
+                      "bytes":  1186,
+                      "sha256":  "9eceb2580e75bb8d418512c169613a6c31e2449370258c10861177b5ec2199b3"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarEmpty.svg",
+                      "bytes":  380,
+                      "sha256":  "2134d6152ed4062152bb5a060a5078f7bb8b93ec18d9f4a5494a4ad1b26394f9"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarEmpty.svg.import",
+                      "bytes":  1191,
+                      "sha256":  "8d62976d9b47bcf18aa0d458cdef27fc7d845f9fc45bc9bf4539d862eebc9d8e"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarError.svg",
+                      "bytes":  760,
+                      "sha256":  "dce719983ffbd1ffa3d99d04882f7da0949cfc673e7db8d2ca6ab1a2ac59befc"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarError.svg.import",
+                      "bytes":  1192,
+                      "sha256":  "bf73592bf464d72e5f7cf8b090db08ef871256cf121a580374b8eaca1da145e9"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarExists.svg",
+                      "bytes":  747,
+                      "sha256":  "499a97cdd74c33a82621e5b7da8f99d214e49596b984093e93c967098ae379f4"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarExists.svg.import",
+                      "bytes":  1194,
+                      "sha256":  "2f790d4b70d338de67c154645fff69f3e4ce439d7977229a7508105178ea6dfc"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarNotFound.svg",
+                      "bytes":  387,
+                      "sha256":  "0ac1d6e6a9b7a2816c214df8e54d67b16a03651561084fcc51d5cf2b803c1535"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarNotFound.svg.import",
+                      "bytes":  1201,
+                      "sha256":  "88aab95f32d7acf3548d407eda400f75755b399710ac04d5487cac6dcfb72539"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarPrivate.svg",
+                      "bytes":  487,
+                      "sha256":  "c07d4697a8d2f497b97f5dd486a39816913611fc4a34748bf688082337a48988"
+                  },
+                  {
+                      "path":  "addons/limboai/icons/LimboVarPrivate.svg.import",
+                      "bytes":  1198,
+                      "sha256":  "d9fd7f2be4aeff760dc354072bf96a6329b2facb0969b1159618bf66c708b5c5"
+                  },
+                  {
+                      "path":  "addons/limboai/LICENSE.md",
+                      "bytes":  1110,
+                      "sha256":  "beed25d187c191d7fc30cc9eed7e040571c86bfedc23bac06ccad05a99ff9b56"
+                  },
+                  {
+                      "path":  "addons/limboai/LOGO_LICENSE.md",
+                      "bytes":  216,
+                      "sha256":  "b3cf21d09f7e2191aed99ae8e3f57e8006bda915f489a732b160bb3fa83e9d31"
+                  },
+                  {
+                      "path":  "addons/limboai/README.md",
+                      "bytes":  12002,
+                      "sha256":  "7dae8877b414d7d2e677f3be62e7ec1e1659ad75c9ecf3d83195d4d575b5fc9a"
+                  },
+                  {
+                      "path":  "addons/limboai/version.txt",
+                      "bytes":  7,
+                      "sha256":  "e1759b009595e3395580e74619ae39b02d8d4d861e150059076c1c9aa2a3675f"
+                  },
+                  {
+                      "path":  "addons/resource_manager/LICENSE.md",
+                      "bytes":  1058,
+                      "sha256":  "3c0a7c79d138a0bc0da550285937eafe6ff5ca0ec2cdb9398dc75fc12f40f52b"
+                  },
+                  {
+                      "path":  "addons/resource_manager/plugin.cfg",
+                      "bytes":  174,
+                      "sha256":  "9a061229773a65922a7f9403021356dfca11b8f2836db97c2fa716cd2d9f98cc"
+                  },
+                  {
+                      "path":  "addons/resource_manager/resource_editor.gd",
+                      "bytes":  29302,
+                      "sha256":  "dfb3d0f5e73b3953e905bd98fa8992a1e3e31bb97df8dd14c92236daaeac9d24"
+                  },
+                  {
+                      "path":  "addons/resource_manager/resource_editor.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "6254d0aebc6289d355f8f43f65ad53640ca1f58b88f6c862d725c24661286e56"
+                  },
+                  {
+                      "path":  "addons/resource_manager/resource_editor.tscn",
+                      "bytes":  10377,
+                      "sha256":  "7619c1815f1949947bcf5d93f32da7c042fb725c50075f6a8d550f7397603d4c"
+                  },
+                  {
+                      "path":  "addons/resource_manager/resource_manager.gd",
+                      "bytes":  4483,
+                      "sha256":  "14434d648d7ba6807dc7bc7bc89737b01cf2e639234b8e62c805cbaf4ceec464"
+                  },
+                  {
+                      "path":  "addons/resource_manager/resource_manager.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "d667c8f04cdc72c6b3953addaf9c84631e6ed7ec700546cfd9019a51a950016d"
+                  },
+                  {
+                      "path":  "art/brush.ttf",
+                      "bytes":  10948,
+                      "sha256":  "b08210992f39879e8190b4f7a810f23356e0ade79448d8b8bbc5208efa097c98"
+                  },
+                  {
+                      "path":  "art/brush.ttf.import",
+                      "bytes":  744,
+                      "sha256":  "b163e97da04e25da1b55bb9d47facb4ef1f5bb98ac30f0813c32e5a3b712fa46"
+                  },
+                  {
+                      "path":  "art/icon.svg",
+                      "bytes":  646,
+                      "sha256":  "29457d0dc16947b69ad8b95f439f5e3924a24be8ce6d40d9210242c52c0b3aa5"
+                  },
+                  {
+                      "path":  "art/icon.svg.import",
+                      "bytes":  1122,
+                      "sha256":  "3006bfeed6686493858ac0465e6d27b3dd469898296b33d4871f1518db73be56"
+                  },
+                  {
+                      "path":  "art/kai.tres",
+                      "bytes":  151,
+                      "sha256":  "becfb55291bc6dbe1de6be35058eb061b8ccfe648de7a4af0ccb8a4f0d57fd3f"
+                  },
+                  {
+                      "path":  "art/menu/buttons.png",
+                      "bytes":  200321,
+                      "sha256":  "14b50be4f8c3276537f69889661002377a2f64123622cb8ca50ef78e32a09dc9"
+                  },
+                  {
+                      "path":  "art/menu/buttons.png.import",
+                      "bytes":  1039,
+                      "sha256":  "67e141bfd5c893311bda363e5ea26521aa13454a253f1167f8acafaee9b5a0f9"
+                  },
+                  {
+                      "path":  "art/menu/controls.svg",
+                      "bytes":  546,
+                      "sha256":  "48c2b3d19f8ee7c3d6e6208170d73a067753ddcbe9434ea07f0b70ea8133c905"
+                  },
+                  {
+                      "path":  "art/menu/controls.svg.import",
+                      "bytes":  1139,
+                      "sha256":  "2ab59029e2721feaa2a3d0daa61e9cc8bc2336754ee3fb4bbc9fb27b9062d4a0"
+                  },
+                  {
+                      "path":  "art/OFL.txt",
+                      "bytes":  4397,
+                      "sha256":  "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08"
+                  },
+                  {
+                      "path":  "art/terrain/terrain.png",
+                      "bytes":  1673005,
+                      "sha256":  "cfc82d7d4bb09aedd2ebe21ddfea33d530b02f01bc49a0ed912c461e64b32160"
+                  },
+                  {
+                      "path":  "art/terrain/terrain.png.import",
+                      "bytes":  1042,
+                      "sha256":  "5fdbedc99b4ab159bb36b28fc0a781d27c9b066cfb071b0c94e338cc91bf1bc3"
+                  },
+                  {
+                      "path":  "audio/field.wav",
+                      "bytes":  10240044,
+                      "sha256":  "3af4a16074d69080196f8f519a6b68c92d656ebab3c8d42015d50f7c5218cc9c"
+                  },
+                  {
+                      "path":  "audio/field.wav.import",
+                      "bytes":  478,
+                      "sha256":  "884c8a81d24bf1434059c858b729928c25bee4943b10d6c556e5434dcf74ecf7"
+                  },
+                  {
+                      "path":  "audio/impact.wav",
+                      "bytes":  15020,
+                      "sha256":  "33722bce0558759e0fa7e90fbbaf6cb99a2f018c4b8ddecbf806c0f4ba68c551"
+                  },
+                  {
+                      "path":  "audio/impact.wav.import",
+                      "bytes":  482,
+                      "sha256":  "ddf88c74d93c99936c5e4b485a0584b2cefab6b59657349bee414ec9a1ba0c9f"
+                  },
+                  {
+                      "path":  "audio/slash.wav",
+                      "bytes":  19052,
+                      "sha256":  "d4cbf324348de850b8455ec3fe5e0d66e7a573bd1175c86e1de03e24bcb46dd0"
+                  },
+                  {
+                      "path":  "audio/slash.wav.import",
+                      "bytes":  478,
+                      "sha256":  "1c79dcfd81aa33b9b7c5aaffc29275c4dbc4e3a5a7f5d76621f255695068794f"
+                  },
+                  {
+                      "path":  "audio/step.wav",
+                      "bytes":  16172,
+                      "sha256":  "97e0e122c800cee5f0fcd2aa574bd180f42c1c0fcc968e4d1475e67ae7f05a3b"
+                  },
+                  {
+                      "path":  "audio/step.wav.import",
+                      "bytes":  476,
+                      "sha256":  "36ac42768eacbd014769c1d2b7d84689efbe7ccfbada33e7223caf5b2b35058c"
+                  },
+                  {
+                      "path":  "config/bandit_stats.tres",
+                      "bytes":  345,
+                      "sha256":  "e51db8302ce23d436269755c012a646f6b73c4862c70e20e0770888e6acbaa9d"
+                  },
+                  {
+                      "path":  "config/board.tres",
+                      "bytes":  618,
+                      "sha256":  "c4cd23ed63ed7d6f8bcdc99098de3634e153637f2ad2d733a37d801f65141313"
+                  },
+                  {
+                      "path":  "config/board_rules.gd",
+                      "bytes":  817,
+                      "sha256":  "8d66385f615aa31c175acc759d73db1f57b6c3011362a79d3b0e992dd27bcc02"
+                  },
+                  {
+                      "path":  "config/board_rules.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "73eba444726b9feba377d31ad675e157e42215e2cd2e8b2697ca708921115b7d"
+                  },
+                  {
+                      "path":  "config/godot_gas/cue_registry.tres",
+                      "bytes":  396,
+                      "sha256":  "d24e8cb5fc41fbc91fbb2b72379109fd98c691a47a2cf9ed1061152f075ac0d1"
+                  },
+                  {
+                      "path":  "config/godot_gas/gameplay_tags.gd",
+                      "bytes":  537,
+                      "sha256":  "e8901c1ca4ff2f6a36405f781ed653cdfc041a2bf694ad69e39d64fcf10f3fb2"
+                  },
+                  {
+                      "path":  "config/godot_gas/gameplay_tags.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "9b14c7210f63efcb1e553f660f4f9cb2a6e13ed6d9ad45c395b629742713c8a4"
+                  },
+                  {
+                      "path":  "config/godot_gas/tag_registry.tres",
+                      "bytes":  347,
+                      "sha256":  "f0a72db1dabf339debe35c26acda9b68578df878e33fc648d5f59999e5938841"
+                  },
+                  {
+                      "path":  "config/impact.tres",
+                      "bytes":  642,
+                      "sha256":  "38a971e432c589f0d7af7e67c997bdb8c57d3b52f770e6accc06cafcb1af39f0"
+                  },
+                  {
+                      "path":  "config/impact_skill.gd",
+                      "bytes":  1864,
+                      "sha256":  "aa27539ca815197652290e469f5420cb714ac02e42c7147ed6288a1f80877b5f"
+                  },
+                  {
+                      "path":  "config/impact_skill.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "5cfc752e6dde28c1e51a8f7d80aafd19fee3ece6e9a7e9c94b5c822bb292f489"
+                  },
+                  {
+                      "path":  "config/patrol.tres",
+                      "bytes":  2804,
+                      "sha256":  "ede286b8b582d1a7006562957f96e8bac6c2f3b569927b49f44e2edfd7520da9"
+                  },
+                  {
+                      "path":  "config/piece_stats.gd",
+                      "bytes":  477,
+                      "sha256":  "bb5e60febafa7d3cb8addaf527c5bbe803f10f2b9adbd7146da1b57808c01bdc"
+                  },
+                  {
+                      "path":  "config/piece_stats.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "09a6a9b2142ff95c627734d448f4de76dafec306dcea1dbe37e1e0f374fc7405"
+                  },
+                  {
+                      "path":  "config/preferences.gd",
+                      "bytes":  1109,
+                      "sha256":  "9e37d00c132f8d248b49673d1c6ae0dead6f7df7f0cb106e75885915572df609"
+                  },
+                  {
+                      "path":  "config/preferences.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "1cefe5e374cded077cc05a050b6ebd8f0a77e15dd80022af113fbf09094315cf"
+                  },
+                  {
+                      "path":  "config/preferences.tres",
+                      "bytes":  180,
+                      "sha256":  "255dfe1176f69e24bb18a78e8124fe73f2e9f4e151c7daeeb70fa39035f12ba0"
+                  },
+                  {
+                      "path":  "config/rogue_stats.tres",
+                      "bytes":  342,
+                      "sha256":  "740b2d05ee5d2c59b0b65935d08ac77ec77f4ff852b2ddd3b0bc4018d190b6bb"
+                  },
+                  {
+                      "path":  "config/slash.tres",
+                      "bytes":  703,
+                      "sha256":  "1eef313acea4beb493989cc49ba0a5b1494616b84afc71d119a44621b7b38dfd"
+                  },
+                  {
+                      "path":  "config/soldier_stats.tres",
+                      "bytes":  463,
+                      "sha256":  "a06f22aa9042052dbb43371b2f04cfb1f15af37c33e17a9db399f2a4d4e0a419"
+                  },
+                  {
+                      "path":  "config/turtle_stats.tres",
+                      "bytes":  237,
+                      "sha256":  "f36faa7d9d5589a3d410b20123680a3a963bf64f6190306ae9bd437a6b95b838"
+                  },
+                  {
+                      "path":  "config/zh.po",
+                      "bytes":  993,
+                      "sha256":  "ae1a899f6d00859a8c04256e728f635b785bb15b74c8608a5fd70b21e8c6fba6"
+                  },
+                  {
+                      "path":  "export_presets.cfg",
+                      "bytes":  801,
+                      "sha256":  "ec32b10a5ede94cea889b42c81e6249885eb7ee45e3a9ecdb94c563ddf35e4a2"
+                  },
+                  {
+                      "path":  "main.gd",
+                      "bytes":  2405,
+                      "sha256":  "14a82f839435df8234f5a24f987513971d5edf1b16ff22ac83d4e9b3bb6e67dc"
+                  },
+                  {
+                      "path":  "main.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "e304b10b85c7562b7df9c50d038568640e566a0442b3327557105bc016e81b5a"
+                  },
+                  {
+                      "path":  "main.tscn",
+                      "bytes":  10828,
+                      "sha256":  "a7216e54200dc0344dbe3d792181341a9771a45291c86e906bfa4ed63cb1c52b"
+                  },
+                  {
+                      "path":  "piece/combat_abilities.gd",
+                      "bytes":  3546,
+                      "sha256":  "588e9a0f218302e7aafe961ab8b7bdb2ffe712458549f83f399bd0f49164bf7c"
+                  },
+                  {
+                      "path":  "piece/combat_abilities.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "2284ea2749a28e063bd206c5aa6f0cf220950f6644dedd6cf729bec3929edcac"
+                  },
+                  {
+                      "path":  "piece/combat_feedback.gd",
+                      "bytes":  3790,
+                      "sha256":  "99d2968a3d8ba19cb797c01fda7bfde8f89879864ff339d380973f39c612f5f2"
+                  },
+                  {
+                      "path":  "piece/combat_feedback.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "b8830eff35b9bbab570bac8f2f91ece0750f5fe337259fdcd7e21b08929c99ee"
+                  },
+                  {
+                      "path":  "piece/combat_feedback.tscn",
+                      "bytes":  4043,
+                      "sha256":  "cf8cde65019e392e72d37274a2dc8498b708956a62de4c992eca502c6f1bc51e"
+                  },
+                  {
+                      "path":  "piece/hit_flash.gdshader",
+                      "bytes":  261,
+                      "sha256":  "0f35471d89588ae871364c0bfc7e22668003d25d6be3469c5269c4449ed4e029"
+                  },
+                  {
+                      "path":  "piece/hit_flash.gdshader.uid",
+                      "bytes":  20,
+                      "sha256":  "35543f9b2eb9609021bfa583ed87153e64de919c093c40c03bb8ea34f159ee2d"
+                  },
+                  {
+                      "path":  "piece/patrol_at_waypoint.gd",
+                      "bytes":  320,
+                      "sha256":  "c6bf85f5bd476d589b6ddb67a8abaed7bbe452e6dcb6d2c55c0717f782839d50"
+                  },
+                  {
+                      "path":  "piece/patrol_at_waypoint.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "5828763c0037d3807c290630322b07251d650a971756fd6a88935b174b9eaf9f"
+                  },
+                  {
+                      "path":  "piece/patrol_engage.gd",
+                      "bytes":  862,
+                      "sha256":  "61d5f0943ace2b6ebd8c9661633fb647dd464ff34071830e63d48975b5d7d4d1"
+                  },
+                  {
+                      "path":  "piece/patrol_engage.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "9377270e403d631113a2e697551dbe81f430e44e4f620bea2fa5b2782cc4aa8d"
+                  },
+                  {
+                      "path":  "piece/patrol_step.gd",
+                      "bytes":  459,
+                      "sha256":  "47a19b17e0376ab14e01f31fb2b1970669354d2c404803095da4ba66895a1186"
+                  },
+                  {
+                      "path":  "piece/patrol_step.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "28c3f008ff077f4ebdfd3f88fbe538c3781d1521b7ffa93dbd44ec784b9504f6"
+                  },
+                  {
+                      "path":  "piece/patrol_tree.gd",
+                      "bytes":  653,
+                      "sha256":  "2b4a4cb68f7ead3bd436f4a28a510bac517dec4975e015995f37c5eddfacff26"
+                  },
+                  {
+                      "path":  "piece/patrol_tree.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "4f3a16f04fd88f6827c461c3f9eb5d1b3732e2809949f07252cf7f45cc981596"
+                  },
+                  {
+                      "path":  "piece/patrol_turn.gd",
+                      "bytes":  703,
+                      "sha256":  "d432ec4e48d799e066aab8e2710772904a94f867a24f01268044b951b78a1ed1"
+                  },
+                  {
+                      "path":  "piece/patrol_turn.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "b15c166855f9c1231c5dfc44e126526436fbec826675d0409af5864ffa472b4f"
+                  },
+                  {
+                      "path":  "piece/patrol_wait.gd",
+                      "bytes":  482,
+                      "sha256":  "3f884d764858662f6bc61e08ecfcaa32ac86034bcd62ad3003ccb91e6e556f63"
+                  },
+                  {
+                      "path":  "piece/patrol_wait.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "e1d0b023de7d10cc8f686253855880adda597ec628daab4e9b4adb44ba7b380c"
+                  },
+                  {
+                      "path":  "piece/slash_arc.gd",
+                      "bytes":  1415,
+                      "sha256":  "44dc78bbd4b64c02c8d346c1224745f62b8633007cc2faf1162c6356fc03c5e9"
+                  },
+                  {
+                      "path":  "piece/slash_arc.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "adc07b2e941320847c3189343f5b44d04db8a61287f6fe7fbcdefd31af60349d"
+                  },
+                  {
+                      "path":  "piece/slash_arc.tscn",
+                      "bytes":  1594,
+                      "sha256":  "2403b446c49de73a16f98fcf2dc5e9b0e66aa750dc9c2e4c5cba39da4583ea1c"
+                  },
+                  {
+                      "path":  "piece/soldier.gd",
+                      "bytes":  9813,
+                      "sha256":  "1c69a86932de3eb282a75509455eb43826dfe935589ed611f5b752c8c1a794df"
+                  },
+                  {
+                      "path":  "piece/soldier.gd.uid",
+                      "bytes":  20,
+                      "sha256":  "46db8ca4654a17bccfb3443286c572cb8615214f72d79b9d8fa74e48814a6486"
+                  },
+                  {
+                      "path":  "piece/soldier.tscn",
+                      "bytes":  4576,
+                      "sha256":  "167bc3c75afcf8a120001576bb62bae21a1fd55fca2018c6df001677b83351fe"
+                  },
+                  {
+                      "path":  "play/board.gd",
+                      "bytes":  7452,
+                      "sha256":  "981144b223533980b5da54cd7daa0dbd4c0e021b2aafadfbd800fc87f812b8a4"
+                  },
+                  {
+                      "path":  "play/board.gd.uid",
+                      "bytes":  19,
+                      "sha256":  "68434a6ac2157a8278e16876e1a2dda733c515a39531cef7fc2b4d0743302c2e"
+                  },
+                  {
+                      "path":  "play/board.tscn",
+                      "bytes":  2677,
+                      "sha256":  "c610cb2748383fd445f7dad0825616d66879f43a7194bb324ad1a6ac1a01a7ed"
+                  },
+                  {
+                      "path":  "project.godot",
+                      "bytes":  2978,
+                      "sha256":  "4dbb218d915865208edd964eddf4ff70a5fd43986ed7a163a41112eb9c38d1b8"
+                  },
+                  {
+                      "path":  "terrain/field.tscn",
+                      "bytes":  65795,
+                      "sha256":  "a3de94030a671e12bcde2e3127158697fc8e9c722d851ffb86a1a7d5858ba233"
+                  },
+                  {
+                      "path":  "terrain/field_tileset.tres",
+                      "bytes":  85290,
+                      "sha256":  "5b96a24a3a81cb68d4b124cae5e4718547783b5687afd27f9c67291f8fa10ff5"
+                  }
+              ]
+}

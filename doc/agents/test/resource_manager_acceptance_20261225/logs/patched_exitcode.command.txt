@@ -1,0 +1,17 @@
+﻿--editor
+--path
+D:\home\github\marsh-heros\docs\agents\test\resource_manager_acceptance_20261225\isolated_patched_final\game
+--rendering-driver
+opengl3
+--resolution
+1440x900
+--log-file
+D:\home\github\marsh-heros\docs\agents\test\resource_manager_acceptance_20261225\logs\patched_exitcode.godot.log
+--
+--acceptance-out=D:/home/github/marsh-heros/docs/agents/test/resource_manager_acceptance_20261225/gui/patched_exitcode
+--acceptance-tag=patched_exitcode
+--acceptance-wait-ms=15000
+--acceptance-expect-resource-manager=1
+--acceptance-reload-type=ImpactSkill
+--acceptance-expect-rows=2
+--acceptance-toggle-test=1

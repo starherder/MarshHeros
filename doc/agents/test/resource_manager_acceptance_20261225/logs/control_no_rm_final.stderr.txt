@@ -1,0 +1,5 @@
+ERROR: Couldn't get editor setting: interface/editor/single_window_mode
+   at: _EDITOR_GET (compat\editor_settings.cpp:18)
+While attempting to print an error, another error was printed:
+ERROR: Condition "p_image.is_null()" is true.
+   at: add_image (scene/gui/rich_text_label.cpp:4565)
