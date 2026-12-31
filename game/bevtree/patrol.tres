@@ -1,10 +1,10 @@
 [gd_resource type="BehaviorTree" format=3 uid="uid://bsamlagbbptsq"]
 
-[ext_resource type="Script" uid="uid://d0rf6g7nk85yq" path="res://piece/patrol_wait.gd" id="1_wait"]
-[ext_resource type="Script" uid="uid://bh66xdvt4xvhh" path="res://piece/patrol_at_waypoint.gd" id="2_at"]
-[ext_resource type="Script" uid="uid://dhhdwr7iwqrp2" path="res://piece/patrol_turn.gd" id="3_turn"]
-[ext_resource type="Script" uid="uid://8ivxv3c6ahmx" path="res://piece/patrol_step.gd" id="4_step"]
-[ext_resource type="Script" uid="uid://oajrkolhra71" path="res://piece/patrol_engage.gd" id="5_engage"]
+[ext_resource type="Script" uid="uid://d0rf6g7nk85yq" path="res://bevtree/patrol_wait.gd" id="1_wait"]
+[ext_resource type="Script" uid="uid://bh66xdvt4xvhh" path="res://bevtree/patrol_at_waypoint.gd" id="2_at"]
+[ext_resource type="Script" uid="uid://dhhdwr7iwqrp2" path="res://bevtree/patrol_turn.gd" id="3_turn"]
+[ext_resource type="Script" uid="uid://8ivxv3c6ahmx" path="res://bevtree/patrol_step.gd" id="4_step"]
+[ext_resource type="Script" uid="uid://oajrkolhra71" path="res://bevtree/patrol_engage.gd" id="5_engage"]
 
 [sub_resource type="BlackboardPlan" id="BlackboardPlan_patrol"]
 var/target/name = &"target"

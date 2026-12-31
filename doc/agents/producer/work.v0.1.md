@@ -33,8 +33,8 @@ Godot 4.8 stable 在 Windows 上完成脚本检查、桌面渲染和交互回归
 ```powershell
 $engine = '.\.godot_v4.8\Godot_v4.8-stable_win64_console.exe'
 & $engine --headless --path game --import
-& $engine --headless --path game --script ../docs/agents/test/verify_board.gd
-& $engine --path game --audio-driver Dummy --script ../docs/agents/test/verify_menu.gd
+& $engine --headless --path game --script ../doc/agents/test/verify_board.gd
+& $engine --path game --audio-driver Dummy --script ../doc/agents/test/verify_menu.gd
 & .\docs\agents\test\export_windows.ps1
 & $engine --headless --main-pack (Resolve-Path dist/MarshHeros-v0.1/MarshHeros.exe).Path --script (Resolve-Path docs/agents/test/verify_board.gd).Path
 ```

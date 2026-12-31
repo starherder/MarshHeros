@@ -7,9 +7,9 @@
 ## 分工与实现
 
 - [助理](../assistant/HAND_OVER.md)安装 [GodotGAS v1.1.2](https://github.com/yulrun/godot-gas/tree/466b877d368c9fb817586992756fc8e8bbc4f67d/GodotGAS)，启用编辑器插件、GameplayCueManager 和项目标签。Godot 4.8 兼容改动涉及 5 个插件脚本，详见助理交接。
-- [程序](../programmer/work.v0.17.md)为每枚棋子挂载独立的 [CombatAbilities](../../../game/piece/combat_abilities.gd)。按初始配置授予 GameplayAbility，通过 Ability.Impact 或 Ability.Slash 发动。命中后向目标施加 GameplayEffect，Effect.Hit 同帧驱动扣血和表现。流血由单层周期效果和 Effect.Bleed 标签控制。
+- [程序](../programmer/work.v0.17.md)为每枚棋子挂载独立的 [CombatAbilities](../../../game/skills/combat_abilities.gd)。按初始配置授予 GameplayAbility，通过 Ability.Impact 或 Ability.Slash 发动。命中后向目标施加 GameplayEffect，Effect.Hit 同帧驱动扣血和表现。流血由单层周期效果和 Effect.Bleed 标签控制。
 - [策划](../designer/work.v0.17.md)配置技能和译文。版本表未指定分配、概率与流血数值，本版采用小兵每次有效出手等概率二选一、土匪只撞击、流氓只挥砍、乌龟无主动技能。对乌龟，撞击直接扣 30，挥砍直接扣 24，随后每秒扣 2，共三跳。再次挥砍刷新剩余次数，保留到下一跳的进度。
-- [原画](../artist/work.v0.17.md)制作可复用的挥砍弧光与碎芒。[音频](../audio/work.v0.17.md)合成刀锋破风和斩击声。制作人接入[棋子](../../../game/piece/soldier.gd)、攻击锁定、受击与[飘字](../../../game/piece/combat_feedback.gd)，为每枚棋子独立控制脉动红光。每跳只更新血量和小号红字，避免重复击退、发声或镜头震动。
+- [原画](../artist/work.v0.17.md)制作可复用的挥砍弧光与碎芒。[音频](../audio/work.v0.17.md)合成刀锋破风和斩击声。制作人接入[棋子](../../../game/piece/piece.gd)、攻击锁定、受击与[飘字](../../../game/skills/combat_feedback.gd)，为每枚棋子独立控制脉动红光。每跳只更新血量和小号红字，避免重复击退、发声或镜头震动。
 - 60 Hz 下撞击保留 [v0.161 热修](work.v0.161.md)第 6 帧命中和 3 帧局部定帧。挥砍第 9 帧命中，刀光、音效、直伤、白闪和 8 像素回弹同时开始。保留 64×64 可编辑地形、LimboAI 巡逻休息和受击反击、菜单、设置和操作。
 
 ## 验收

@@ -1,6 +1,6 @@
 extends SceneTree
 ## 从仓库根目录运行（需已导入资源）：
-## godot --headless --path game --script ../docs/agents/test/verify_board.gd
+## godot --headless --path game --script ../doc/agents/test/verify_board.gd
 
 const Board = preload("res://play/board.gd")
 const Terrain = preload("terrain_v015.gd")

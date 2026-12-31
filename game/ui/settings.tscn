@@ -1,0 +1,157 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/settings.gd" id="settings_script"]
+[ext_resource type="Resource" path="res://config/preferences.tres" id="preferences"]
+[ext_resource type="FontFile" path="res://art/brush.ttf" id="brush"]
+[ext_resource type="SystemFont" path="res://art/kai.tres" id="kai"]
+[ext_resource type="Texture2D" path="res://art/menu/buttons.png" id="buttons"]
+[ext_resource type="Texture2D" path="res://art/menu/controls.svg" id="controls"]
+
+
+[sub_resource type="AtlasTexture" id="start"]
+atlas = ExtResource("buttons")
+region = Rect2(0, 0, 600, 144)
+
+[sub_resource type="StyleBoxTexture" id="start_style"]
+texture = SubResource("start")
+
+[sub_resource type="AtlasTexture" id="off"]
+atlas = ExtResource("controls")
+region = Rect2(0, 0, 62, 36)
+
+[sub_resource type="AtlasTexture" id="on"]
+atlas = ExtResource("controls")
+region = Rect2(70, 0, 62, 36)
+
+[sub_resource type="AtlasTexture" id="knob"]
+atlas = ExtResource("controls")
+region = Rect2(140, 4, 28, 28)
+
+[sub_resource type="StyleBoxFlat" id="paper"]
+bg_color = Color(1, 0.955, 0.846, 1)
+content_margin_left = 46
+content_margin_right = 46
+content_margin_top = 31
+content_margin_bottom = 31
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_left = 8
+corner_radius_bottom_right = 8
+border_color = Color(0.81, 0.64, 0.34, 1)
+border_width_left = 3
+border_width_right = 3
+border_width_top = 3
+border_width_bottom = 3
+
+[sub_resource type="StyleBoxFlat" id="line"]
+bg_color = Color(0.82, 0.74, 0.59, 1)
+content_margin_left = 0
+content_margin_right = 0
+content_margin_top = 3
+content_margin_bottom = 3
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[sub_resource type="StyleBoxFlat" id="fill"]
+bg_color = Color(0.72, 0.19, 0.1, 1)
+content_margin_left = 0
+content_margin_right = 0
+content_margin_top = 3
+content_margin_bottom = 3
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[sub_resource type="Theme" id="theme"]
+default_font = ExtResource("kai")
+default_font_size = 24
+Label/colors/font_color = Color(0.065, 0.19, 0.19, 1)
+Button/colors/font_color = Color(1, 0.955, 0.846, 1)
+Button/colors/font_hover_color = Color(1, 0.85, 0.48, 1)
+Button/colors/font_pressed_color = Color(1, 0.93, 0.75, 1)
+
+[node name="Settings" type="ColorRect"]
+script = ExtResource("settings_script")
+preferences = ExtResource("preferences")
+theme = SubResource("theme")
+anchors_preset = -1
+anchor_left = 0
+anchor_top = 0
+anchor_right = 1
+anchor_bottom = 1
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.025, 0.09, 0.1, 0.64)
+
+[node name="Panel" type="PanelContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("paper")
+
+[node name="Rows" type="VBoxContainer" parent="Panel"]
+custom_minimum_size = Vector2(372, 0)
+theme_override_constants/separation = 24
+
+[node name="Heading" type="Label" parent="Panel/Rows"]
+theme_override_fonts/font = ExtResource("brush")
+theme_override_font_sizes/font_size = 46
+text = "SETTINGS"
+horizontal_alignment = 1
+
+[node name="Line" type="HSeparator" parent="Panel/Rows"]
+theme_override_styles/separator = SubResource("line")
+
+[node name="Display" type="HBoxContainer" parent="Panel/Rows"]
+
+[node name="Text" type="Label" parent="Panel/Rows/Display"]
+size_flags_horizontal = 3
+text = "FULLSCREEN"
+
+[node name="Fullscreen" type="CheckButton" parent="Panel/Rows/Display"]
+unique_name_in_owner = true
+mouse_default_cursor_shape = 2
+theme_override_icons/checked = SubResource("on")
+theme_override_icons/unchecked = SubResource("off")
+
+[node name="Audio" type="HBoxContainer" parent="Panel/Rows"]
+theme_override_constants/separation = 20
+
+[node name="Text" type="Label" parent="Panel/Rows/Audio"]
+text = "VOLUME"
+
+[node name="Volume" type="HSlider" parent="Panel/Rows/Audio"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+theme_override_icons/grabber = SubResource("knob")
+theme_override_icons/grabber_highlight = SubResource("knob")
+theme_override_styles/slider = SubResource("line")
+theme_override_styles/grabber_area = SubResource("fill")
+theme_override_styles/grabber_area_highlight = SubResource("fill")
+
+[node name="VolumeLabel" type="Label" parent="Panel/Rows/Audio"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 0)
+horizontal_alignment = 2
+
+[node name="Done" type="Button" parent="Panel/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(222, 58)
+size_flags_horizontal = 4
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("brush")
+theme_override_font_sizes/font_size = 31
+theme_override_styles/normal = SubResource("start_style")
+theme_override_styles/hover = SubResource("start_style")
+theme_override_styles/pressed = SubResource("start_style")
+text = "DONE"
+

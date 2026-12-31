@@ -3,27 +3,27 @@
 | 文件 | 用途 | 创建时间（本地时间） |
 | --- | --- | --- |
 | [RULES.md](RULES.md) | 既有程序职责与代码规范 | 2026-12-23 15:07:37 |
-| [board_rules.gd](../../../game/config/board_rules.gd) | 棋盘配置资源类型，v0.13 增加流氓巡逻路点 | 2026-12-23 21:51:08 |
+| [board_rules.gd](../../../game/play/board_rules.gd) | 棋盘配置资源类型，v0.13 增加流氓巡逻路点 | 2026-12-23 21:51:08 |
 | [board.tres](../../../game/config/board.tres) | v0.1 地图、出生、步时和相机参数 | 2026-12-23 21:51:08 |
-| [board.tscn](../../../game/play/board.tscn) | 地形、相机、四枚棋子及脚步，土匪和流氓各挂载一个手动更新的 BTPlayer | 2026-12-23 21:51:08 |
+| [demo.tscn](../../../game/scenes/demo.tscn) | 地形、相机、四枚棋子及脚步，土匪和流氓各挂载一个手动更新的 BTPlayer | 2026-12-23 21:51:08 |
 | [board.gd](../../../game/play/board.gd) | v0.161 接入乌龟，处理选择、占格、步进、撞击、追击寻路、相机和 HUD 信号 | 2026-12-23 21:51:23 |
 | [terrain_v015.gd](../test/terrain_v015.gd) | 旧地图格长和布局，已移出游戏工程。后续直接编辑 [field.tscn](../../../game/terrain/field.tscn) | 2026-12-23 21:51:04 |
 | [work.v0.1.md](work.v0.1.md) | v0.1 棋盘接入和操作说明 | 2026-12-23 21:52:05 |
 | [filelist.md](filelist.md) | 程序文件索引 | 2026-12-23 21:52:05 |
-| [patrol_tree.gd](../../../game/piece/patrol_tree.gd) | 初始化独立黑板，接收受击和死亡信号 | 2026-12-24 11:21:58 |
-| [patrol_wait.gd](../../../game/piece/patrol_wait.gd) | v0.161 路点和受阻后的休息任务，可被受击中断 | 2026-12-24 11:52:45 |
-| [patrol_at_waypoint.gd](../../../game/piece/patrol_at_waypoint.gd) | 判断是否抵达当前目标路点 | 2026-12-24 11:52:45 |
-| [patrol_step.gd](../../../game/piece/patrol_step.gd) | 向棋盘申请前进一步，受阻时返回失败 | 2026-12-24 11:52:45 |
-| [patrol_turn.gd](../../../game/piece/patrol_turn.gd) | 切换目标路点，支持反向折返 | 2026-12-24 11:52:45 |
-| [patrol.tres](../../../game/config/patrol.tres) | 土匪与流氓共用的 LimboAI 行为树，v0.161 分离路段移动与休息，优先战斗 | 2026-12-24 11:53:15 |
+| [patrol_tree.gd](../../../game/bevtree/patrol_tree.gd) | 初始化独立黑板，接收受击和死亡信号 | 2026-12-24 11:21:58 |
+| [patrol_wait.gd](../../../game/bevtree/patrol_wait.gd) | v0.161 路点和受阻后的休息任务，可被受击中断 | 2026-12-24 11:52:45 |
+| [patrol_at_waypoint.gd](../../../game/bevtree/patrol_at_waypoint.gd) | 判断是否抵达当前目标路点 | 2026-12-24 11:52:45 |
+| [patrol_step.gd](../../../game/bevtree/patrol_step.gd) | 向棋盘申请前进一步，受阻时返回失败 | 2026-12-24 11:52:45 |
+| [patrol_turn.gd](../../../game/bevtree/patrol_turn.gd) | 切换目标路点，支持反向折返 | 2026-12-24 11:52:45 |
+| [patrol.tres](../../../game/bevtree/patrol.tres) | 土匪与流氓共用的 LimboAI 行为树，v0.161 分离路段移动与休息，优先战斗 | 2026-12-24 11:53:15 |
 | `patrol_{at_waypoint,step,turn,wait}.gd.uid` | Godot 为四个巡逻任务生成的脚本标识 | 2026-12-24 11:57:31 |
-| [patrol_engage.gd](../../../game/piece/patrol_engage.gd) | 战斗等待、追击反击和返回巡逻路点 | 2026-12-24 18:32:08 |
+| [patrol_engage.gd](../../../game/bevtree/patrol_engage.gd) | 战斗等待、追击反击和返回巡逻路点 | 2026-12-24 18:32:08 |
 | `patrol_engage.gd.uid` | Godot 为追击任务生成的脚本标识 | 2026-12-24 18:32:46 |
 | [work.v0.16.md](work.v0.16.md) | 棋盘与巡逻战斗工作记录 | 2026-12-24 18:33 |
 | [HAND_OVER.md](HAND_OVER.md) | 程序交接及验收关注项 | 2026-12-24 18:33 |
 | [work.v0.161.md](work.v0.161.md) | 乌龟占格与分段巡逻工作记录 | 2026-12-24 18:50:11 |
-| [combat_abilities.gd](../../../game/piece/combat_abilities.gd) | v0.17 GodotGAS 能力授予、受击事件、流血周期和清理 | 2026-12-25 10:30:30 |
-| [combat_abilities.gd.uid](../../../game/piece/combat_abilities.gd.uid) | Godot 导入时生成的技能适配脚本标识 | 2026-12-25 10:31:14 |
+| [combat_abilities.gd](../../../game/skills/combat_abilities.gd) | v0.17 GodotGAS 能力授予、受击事件、流血周期和清理 | 2026-12-25 10:30:30 |
+| [combat_abilities.gd.uid](../../../game/skills/combat_abilities.gd.uid) | Godot 导入时生成的技能适配脚本标识 | 2026-12-25 10:31:14 |
 | [work.v0.17.md](work.v0.17.md) | 技能接入与流血验收记录 | 2026-12-25 10:33:09 |
 | [work.resource_manager_v0.1.0.md](work.resource_manager_v0.1.0.md) | ResourceManager v0.1.0 上游来源、原版基线、本地 Godot 4.8 兼容补丁、最终哈希、证据与边界 | 2026-12-25 11:51:16 |
 | [harness/project.godot](verify_resource_manager_v0.1.0/harness/project.godot) | 隔离探针工程，启用 ResourceManager 与只读观测器（不含上游插件副本） | 2026-12-25 11:51:16 |

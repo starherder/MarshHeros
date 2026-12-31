@@ -34,11 +34,11 @@ enabled=PackedStringArray("res://addons/GodotGAS/plugin.cfg", "res://addons/reso
 
 [godot_gas]
 
-resources/attributes/draft_configuration_file="res://config/godot_gas/attributes_draft.cfg"
-resources/attributes/output_directory="res://config/godot_gas/attributes"
-resources/cues/registry_file="res://config/godot_gas/cue_registry.tres"
-resources/tags/registry_file="res://config/godot_gas/tag_registry.tres"
-resources/tags/generated_script="res://config/godot_gas/gameplay_tags.gd"
+resources/attributes/draft_configuration_file="res://skills/godot_gas/attributes_draft.cfg"
+resources/attributes/output_directory="res://skills/godot_gas/attributes"
+resources/cues/registry_file="res://skills/godot_gas/cue_registry.tres"
+resources/tags/registry_file="res://skills/godot_gas/tag_registry.tres"
+resources/tags/generated_script="res://skills/godot_gas/gameplay_tags.gd"
 
 [input]
 

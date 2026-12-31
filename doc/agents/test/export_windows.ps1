@@ -1,7 +1,12 @@
-# Run from PowerShell using the bundled engine and matching Windows export templates.
+# Run from PowerShell with matching Windows export templates. Use -GodotPath for a separate installation.
+param([string]$GodotPath)
+
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '../../..')).Path
-$godot = Join-Path $root '.godot_v4.8/Godot_v4.8-stable_win64_console.exe'
+if (-not $GodotPath) {
+    $GodotPath = Join-Path $root '.godot_v4.8/Godot_v4.8-stable_win64_console.exe'
+}
+$godot = (Resolve-Path -LiteralPath $GodotPath).Path
 $project = Join-Path $root 'game'
 $output = Join-Path $root 'dist/MarshHeros-v0.17'
 $limbo = Join-Path $project 'addons/limboai'
@@ -22,4 +27,7 @@ Copy-Item -LiteralPath (Join-Path $project 'art/OFL.txt') -Destination $output
 Copy-Item -LiteralPath (Join-Path $limbo 'LICENSE.md') -Destination (Join-Path $output 'LimboAI-LICENSE.md')
 Copy-Item -LiteralPath (Join-Path $limbo 'LOGO_LICENSE.md') -Destination (Join-Path $output 'LimboAI-LOGO_LICENSE.md')
 Copy-Item -LiteralPath (Join-Path $project 'addons/GodotGAS/LICENSE') -Destination (Join-Path $output 'GodotGAS-LICENSE.txt')
-Copy-Item -LiteralPath (Join-Path $project 'addons/dialogue_manager/LICENSE') -Destination (Join-Path $output 'DialogueManager-LICENSE.txt')
+$dialogueManager = Join-Path $project 'addons/dialogue_manager'
+if (Test-Path -LiteralPath $dialogueManager -PathType Container) {
+    Copy-Item -LiteralPath (Join-Path $dialogueManager 'LICENSE') -Destination (Join-Path $output 'DialogueManager-LICENSE.txt')
+}

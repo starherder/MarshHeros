@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="ImpactSkill" load_steps=3 format=3]
 
-[ext_resource type="Script" path="res://config/impact_skill.gd" id="1_skill"]
+[ext_resource type="Script" path="res://skills/impact_skill.gd" id="1_skill"]
 [ext_resource type="AudioStream" path="res://audio/impact.wav" id="2_hit"]
 
 [resource]

@@ -1,7 +1,7 @@
 @tool
 extends BTCondition
 
-const Piece = preload("res://piece/soldier.gd")
+const Piece = preload("res://piece/piece.gd")
 
 
 func _tick(_delta: float) -> Status:

@@ -5,7 +5,7 @@
 | [RULES.md](RULES.md) | 制作人职责 | 2026-12-23 16:31:34 |
 | [project.godot](../../../game/project.godot) | 工程入口、窗口、输入与翻译注册 | 2026-12-23 21:49:12 |
 | [preferences.tres](../../../game/config/preferences.tres) | 设置初始值 | 2026-12-23 21:51:03 |
-| [preferences.gd](../../../game/config/preferences.gd) | 加载、应用、保存设置 | 2026-12-23 21:51:03 |
+| [preferences.gd](../../../game/ui/preferences.gd) | 加载、应用、保存设置 | 2026-12-23 21:51:03 |
 | [main.gd](../../../game/main.gd) | 场景交接与音量全屏控制 | 2026-12-23 21:52:49 |
 | [main.tscn](../../../game/main.tscn) | 菜单、设置和棋盘 HUD | 2026-12-23 21:53:15 |
 | [export_presets.cfg](../../../game/export_presets.cfg) | Windows 导出预设 | 2026-12-23 21:54:24 |
@@ -23,21 +23,21 @@
 | [field_tileset.tres](../../../game/terrain/field_tileset.tres) | 地形图集与四角拼接、通行属性 | 2026-12-24 13:27:55 |
 | [work.v0.15.md](work.v0.15.md) | v0.15 改图方式、数据来源、回归和交付 | 2026-12-24 13:32:14 |
 | [work.v0.16.md](work.v0.16.md) | 撞击、碰撞层、分工、验收与发行 | 2026-12-24 18:31:26 |
-| [impact_skill.gd](../../../game/config/impact_skill.gd) | 技能数值、表现与伤害公式，附 UID | 2026-12-24 18:31:26 |
-| [piece_stats.gd](../../../game/config/piece_stats.gd) | 角色血量上限、攻防与技能绑定，附 UID | 2026-12-24 18:31:26 |
+| [impact_skill.gd](../../../game/skills/impact_skill.gd) | 技能数值、表现与伤害公式，附 UID | 2026-12-24 18:31:26 |
+| [piece_stats.gd](../../../game/piece/piece_stats.gd) | 角色血量上限、攻防与技能绑定，附 UID | 2026-12-24 18:31:26 |
 | `.work/producer/v0.16/` | 本地导入、脚本解析、源码和内嵌资源回归、导出及发行程序日志 | 2026-12-24 18:32:43 |
 | `dist/MarshHeros-v0.16/` | Windows 发行目录，包含 EXE、LimboAI 发行库及四份许可证 | 2026-12-24 18:35:08 |
 | `.work/producer/v0.16/runner/` | 本地 Godot 与编辑器版 LimboAI 库，复测内嵌游戏资源 | 2026-12-24 18:35:18 |
 | `.work/producer/v0.16/compare.gd` 和同目录的 12 张裁图 | 在运行实例中切换血条位置，取三种方向的命中帧和回弹帧 | 2026-12-24 18:36:34 |
 | [health_bar_v016.png](health_bar_v016.png) | 血条位置与伤害数字、选框的同帧对比 | 2026-12-24 18:36:53 |
 | [HAND_OVER.md](HAND_OVER.md) | 版本状态、数值调整和回归注意事项 | 2026-12-24 18:37:36 |
-| [hit_flash.gdshader](../../../game/piece/hit_flash.gdshader) | 受击棋面的白闪材质，附 UID | 2026-12-24 18:48:18 |
+| [hit_flash.gdshader](../../../game/skills/hit_flash.gdshader) | 受击棋面的白闪材质，附 UID | 2026-12-24 18:48:18 |
 | [verify_turtle_v0161.gd](verify_turtle_v0161.gd) | 乌龟全血量、逐帧命中及飘字复用测试 | 2026-12-24 18:49:19 |
 | `.work/producer/v0.161/` | 本版资源导入、脚本、回归与导出日志 | 2026-12-24 18:49:38 |
 | `dist/MarshHeros-v0.161/` | Windows 发行目录 | 2026-12-24 18:51:49 |
 | [work.v0.161.md](work.v0.161.md) | 战斗表现、巡逻休息、乌龟与撞击力度热修的分工、验收与发行 | 2026-12-24 18:56 |
-| [soldier.gd](../../../game/piece/soldier.gd)、[soldier.tscn](../../../game/piece/soldier.tscn) | v0.17 接入每棋子独立的 GodotGAS 组件、命中及流血红光 | 2026-12-23 21:51:18 |
-| [combat_feedback.gd](../../../game/piece/combat_feedback.gd)、[combat_feedback.tscn](../../../game/piece/combat_feedback.tscn) | v0.17 按技能区分火花和弧光，流血复用飘字池 | 2026-12-24 18:31:57 |
+| [piece.gd](../../../game/piece/piece.gd)、[piece.tscn](../../../game/piece/piece.tscn) | v0.17 接入每棋子独立的 GodotGAS 组件、命中及流血红光 | 2026-12-23 21:51:18 |
+| [combat_feedback.gd](../../../game/skills/combat_feedback.gd)、[combat_feedback.tscn](../../../game/skills/combat_feedback.tscn) | v0.17 按技能区分火花和弧光，流血复用飘字池 | 2026-12-24 18:31:57 |
 | `.work/producer/v0.17/` | 源码、导入、脚本检查、导出和发行日志，桌面排查副本与实录抽帧 | 2026-12-25 10:31:11 |
 | `dist/MarshHeros-v0.17/` | 发行程序、LimboAI 发行库及五份许可 | 2026-12-25 10:33:48 |
 | `.work/producer/v0.17/runner/` | 验证内嵌资源的临时 Godot 4.8 与 LimboAI 库 | 2026-12-25 10:34:22 |

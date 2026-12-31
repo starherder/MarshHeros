@@ -1,9 +1,9 @@
 extends SceneTree
-## godot --headless --path game --script ../docs/agents/test/verify_patrol.gd
+## godot --headless --path game --script ../doc/agents/test/verify_patrol.gd
 
 const Main = preload("res://main.gd")
 const Board = preload("res://play/board.gd")
-const Piece = preload("res://piece/soldier.gd")
+const Piece = preload("res://piece/piece.gd")
 const POINTS: Array[Vector2i] = [
 	Vector2i(34, 29), Vector2i(37, 29), Vector2i(37, 27), Vector2i(34, 27),
 ]

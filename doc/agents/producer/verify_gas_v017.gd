@@ -3,7 +3,7 @@ extends SceneTree
 
 const Main = preload("res://main.gd")
 const Board = preload("res://play/board.gd")
-const SLASH: ImpactSkill = preload("res://config/slash.tres")
+const SLASH: ImpactSkill = preload("res://config/skill_slash.tres")
 
 
 func _initialize() -> void:

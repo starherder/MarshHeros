@@ -11,7 +11,7 @@
 | 2026-12-24 18:50 | [impact_v0161.gif](impact_v0161.gif) | 从 Godot 实际渲染帧裁取接近乌龟和连续三次撞击的画面 |
 | 2026-12-24 19:06 | [impact_v0161_heavy.gif](impact_v0161_heavy.gif) | 撞击热修后的三连击实录，保留三次命中白闪和镜头反馈 |
 | 2026-12-25 10:29 | [GodotGAS](../../../game/addons/GodotGAS/) | 上游 v1.1.2、MIT 许可与 Godot 4.8 兼容修改，见交接 |
-| 2026-12-25 10:30 | [插件配置](../../../game/config/godot_gas/) | cue_registry.tres、tag_registry.tres、自动生成的 gameplay_tags.gd 与 UID |
+| 2026-12-25 10:30 | [插件配置](../../../game/skills/godot_gas/) | cue_registry.tres、tag_registry.tres、自动生成的 gameplay_tags.gd 与 UID |
 | 2026-12-25 10:32 | [playthrough_v017.gd](playthrough_v017.gd) | 双技实战、动态红光、三次跳伤和重开验收 |
 | 2026-12-25 10:33 | [skills_v017.gif](skills_v017.gif) | 实机录制从接近乌龟到流血结束的画面 |
 | 2026-12-25 12:01 | [run_formal_project_acceptance.ps1](resource_manager_acceptance_20261225/run_formal_project_acceptance.ps1) | ResourceManager 本地 4.8 补丁实装后，由助理在正式 game 工程执行无界面导入和编辑器加载冒烟，保存前后清单、日志、退出码与改动差异 |

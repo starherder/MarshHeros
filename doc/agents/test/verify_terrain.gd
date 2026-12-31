@@ -1,5 +1,5 @@
 extends SceneTree
-## godot --headless --path game --script ../docs/agents/test/verify_terrain.gd
+## godot --headless --path game --script ../doc/agents/test/verify_terrain.gd
 
 const Legacy = preload("terrain_v015.gd")
 const Board = preload("res://play/board.gd")
@@ -18,7 +18,7 @@ func _initialize() -> void:
 func _run() -> void:
 	create_timer(15.0).timeout.connect(quit.bind(2))
 	var original := preload("res://terrain/field.tscn").instantiate() as TileMapLayer
-	var board := preload("res://play/board.tscn").instantiate() as Board
+	var board := preload("res://scenes/demo.tscn").instantiate() as Board
 	var passed := _check_original(original) and _test_edits(board, original)
 	if original:
 		original.free()

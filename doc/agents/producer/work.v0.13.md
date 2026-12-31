@@ -7,8 +7,8 @@
 ## 分工与规则
 
 - 策划在 [zh.po](../../../game/config/zh.po) 添加 ROGUE 译文，在 [board.tres](../../../game/config/board.tres) 配置 `rogue_patrol_points`。从 (30,32) 出发，经 (30,34)、(26,34)、(26,32) 回到起点，每圈 12 步。土匪保留原有的 10 步路线。两条路线都在开场视野内，避开小兵出生行与出生列。
-- 程序负责 [棋盘场景](../../../game/play/board.tscn)、[棋盘逻辑](../../../game/play/board.gd)、[路点字段](../../../game/config/board_rules.gd) 和[巡逻行为树](../../../game/piece/patrol_tree.gd)。两枚巡逻棋子复用同一脚本，各自记录目标路点、行进方向和剩余停留时间。每到拐角停留 0.45 秒，受阻时折返。
-- 三枚棋子复用[小兵场景](../../../game/piece/soldier.tscn)及其[步进逻辑](../../../game/piece/soldier.gd)，沿四向单步移动 64 像素，0.20 秒内二次加速。棋子在碰撞层 1，掩码为空。棋盘按小兵、土匪、流氓的顺序检查目标格，禁入不可通行地形及其他棋子占用的起点和终点。
+- 程序负责 [棋盘场景](../../../game/scenes/demo.tscn)、[棋盘逻辑](../../../game/play/board.gd)、[路点字段](../../../game/play/board_rules.gd) 和[巡逻行为树](../../../game/bevtree/patrol_tree.gd)。两枚巡逻棋子复用同一脚本，各自记录目标路点、行进方向和剩余停留时间。每到拐角停留 0.45 秒，受阻时折返。
+- 三枚棋子复用[小兵场景](../../../game/piece/piece.tscn)及其[步进逻辑](../../../game/piece/piece.gd)，沿四向单步移动 64 像素，0.20 秒内二次加速。棋子在碰撞层 1，掩码为空。棋盘按小兵、土匪、流氓的顺序检查目标格，禁入不可通行地形及其他棋子占用的起点和终点。
 - 测试负责巡逻与菜单回归脚本。制作人负责集成、[工程版本](../../../game/project.godot)、[Windows 预设](../../../game/export_presets.cfg)、[导出脚本](../test/export_windows.ps1)及验收。地图、字体、棋面样式、脚步和音乐沿用原资源。
 
 ## 验收与交付

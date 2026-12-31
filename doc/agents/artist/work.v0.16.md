@@ -4,9 +4,9 @@
 
 ## 接入
 
-[战斗反馈场景](../../../game/piece/combat_feedback.tscn)的根节点为 `Node2D`，作为棋子的直接子节点与 `Visual` 同级，位置保持 `(0, 0)`。棋面前冲和受击回弹期间，血条和底座跟随棋面，飘字和闪光以格心为基准。全部 Control 忽略鼠标事件。
+[战斗反馈场景](../../../game/skills/combat_feedback.tscn)的根节点为 `Node2D`，作为棋子的直接子节点与 `Visual` 同级，位置保持 `(0, 0)`。棋面前冲和受击回弹期间，血条和底座跟随棋面，飘字和闪光以格心为基准。全部 Control 忽略鼠标事件。
 
-| [脚本](../../../game/piece/combat_feedback.gd)接口 | 用法 |
+| [脚本](../../../game/skills/combat_feedback.gd)接口 | 用法 |
 | --- | --- |
 | `set_bar_offset(offset: Vector2)` | 传入棋面相对格心的当前位置，直接设置 `HealthBar.position`，同时移动 `Bezel` 和 `Health`。回位时传入 `Vector2.ZERO`。 |
 | `set_health(hp: int, max_hp: int)` | 初始化、扣血后调用。剩余比例大于一半显示绿色，降至一半显示金色，降至四分之一显示朱红，零血隐藏槽框。 |

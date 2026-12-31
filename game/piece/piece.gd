@@ -4,7 +4,7 @@ extends CharacterBody2D
 signal hit_received(attacker: CombatPiece, damage: int)
 signal died()
 
-const Feedback = preload("res://piece/combat_feedback.gd")
+const Feedback = preload("res://skills/combat_feedback.gd")
 
 @export_group("Piece")
 @export var rules: BoardRules

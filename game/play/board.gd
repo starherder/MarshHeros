@@ -3,9 +3,9 @@ extends Node2D
 signal selection_changed(selected: bool)
 signal player_died()
 
-const Rules = preload("res://config/board_rules.gd")
-const SoldierPiece = preload("res://piece/soldier.gd")
-const PatrolTree = preload("res://piece/patrol_tree.gd")
+const Rules = preload("res://play/board_rules.gd")
+const SoldierPiece = preload("res://piece/piece.gd")
+const PatrolTree = preload("res://bevtree/patrol_tree.gd")
 const HIT_KICK := [4.0, 2.0, -3.0, -1.0, 1.0, 0.0]
 const DIRECTIONS: Dictionary[StringName, Vector2i] = {
 	&"move_up": Vector2i.UP,

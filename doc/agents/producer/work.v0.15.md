@@ -10,7 +10,7 @@
 
 ## 数据与美术
 
-- [field.tscn](../../../game/terrain/field.tscn) 的 TileMapLayer 保存全部 4096 格，不挂脚本。[棋盘](../../../game/play/board.tscn)直接实例化该场景，[棋盘逻辑](../../../game/play/board.gd)读取格心和 TileData 的布尔属性 `walkable`。启动、返回和重新开始都不会覆盖已保存的地形。
+- [field.tscn](../../../game/terrain/field.tscn) 的 TileMapLayer 保存全部 4096 格，不挂脚本。[棋盘](../../../game/scenes/demo.tscn)直接实例化该场景，[棋盘逻辑](../../../game/play/board.gd)读取格心和 TileData 的布尔属性 `walkable`。启动、返回和重新开始都不会覆盖已保存的地形。
 - [field_tileset.tres](../../../game/terrain/field_tileset.tres) 可直接供其他 TileMapLayer 使用。[图集](../../../game/art/terrain/terrain.png)为 1728×768 像素，每格 64×64 像素。一个 Terrain 集按四角匹配，共 243 种中心与四角组合，另有 81 个纯地形变体。[绘图工具](../artist/terrain_atlas.py)复用旧版矢量画笔，按方向和端点逐像素校验 1296 条边。
 - 保留原地图每格的地形类型和通行属性。树冠、花草、水波及岸线细节根据新图块重新铺设。旧四张分区图已移除。
 - [旧布局](../test/terrain_v015.gd)保存在测试目录，用于迁移、旧版绘图和自动化回归。游戏运行、日常改图和导出均不调用[一次性迁移工具](migrate_field_v015.gd)。该工具只有显式传入 `-- --restore-v015` 时才会覆盖当前场景与 TileSet，恢复本次迁移的初始地图。

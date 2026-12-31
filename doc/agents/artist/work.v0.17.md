@@ -4,7 +4,7 @@
 
 ## 接入
 
-将 [SlashArc](../../../game/piece/slash_arc.tscn) 实例挂在受击棋子根节点下，作为 Visual 的同级节点，局部位置保持为零。挥砍命中时调用 `play(direction)`，方向为受击者格坐标减攻击者格坐标，转为 Vector2。刀光内部已计入 8 px 击退，无需跟随棋面再移动一次。若更改挥砍的 `recoil_px`，同步调整[脚本](../../../game/piece/slash_arc.gd)中的 CONTACT 和场景内 Shards 的位置。
+将 [SlashArc](../../../game/skills/slash_arc.tscn) 实例挂在受击棋子根节点下，作为 Visual 的同级节点，局部位置保持为零。挥砍命中时调用 `play(direction)`，方向为受击者格坐标减攻击者格坐标，转为 Vector2。刀光内部已计入 8 px 击退，无需跟随棋面再移动一次。若更改挥砍的 `recoil_px`，同步调整[脚本](../../../game/skills/slash_arc.gd)中的 CONTACT 和场景内 Shards 的位置。
 
 ## 表现
 

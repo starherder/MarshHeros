@@ -1,6 +1,6 @@
 extends Node2D
 
-const SlashArc = preload("res://piece/slash_arc.gd")
+const SlashArc = preload("res://skills/slash_arc.gd")
 
 var _next_slot: int = 0
 var _flights: Array[Tween] = []

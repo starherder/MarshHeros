@@ -4,9 +4,9 @@
 
 ## 发动与命中
 
-[CombatAbilities](../../../game/piece/combat_abilities.gd) 是每枚棋子独立的 GodotGAS `AbilitySystemComponent`。初始化时按主、副技能类型各授予一次 `Strike`。小兵持有撞击和挥砍，土匪持有撞击，流氓持有挥砍，乌龟没有主动技能。局内不重新授予。
+[CombatAbilities](../../../game/skills/combat_abilities.gd) 是每枚棋子独立的 GodotGAS `AbilitySystemComponent`。初始化时按主、副技能类型各授予一次 `Strike`。小兵持有撞击和挥砍，土匪持有撞击，流氓持有挥砍，乌龟没有主动技能。局内不重新授予。
 
-[棋子](../../../game/piece/soldier.gd) 选定技能后调用 `activate`。插件按 `Ability.Impact` 或 `Ability.Slash` 激活能力，立即发出 `started` 调用 `start_attack`。命中判定成功后，由攻击方组件向目标施加瞬时效果，`Effect.Hit` 事件同步调用目标的 `take_hit`。血量、伤害结算和表现由棋子管理。
+[棋子](../../../game/piece/piece.gd) 选定技能后调用 `activate`。插件按 `Ability.Impact` 或 `Ability.Slash` 激活能力，立即发出 `started` 调用 `start_attack`。命中判定成功后，由攻击方组件向目标施加瞬时效果，`Effect.Hit` 事件同步调用目标的 `take_hit`。血量、伤害结算和表现由棋子管理。
 
 ## 流血时钟
 

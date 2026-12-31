@@ -2,7 +2,7 @@ extends SceneTree
 ## 从出生点用鼠标和物理键事件实战。只观察游戏状态，不摆放棋子、不调用战斗接口。
 
 const Main = preload("res://main.gd")
-const Piece = preload("res://piece/soldier.gd")
+const Piece = preload("res://piece/piece.gd")
 
 var main: Main
 var player: Piece

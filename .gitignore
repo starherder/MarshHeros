@@ -18,6 +18,10 @@
 .project
 .cproject
 
+# Godot 编辑器缓存和 LimboAI 热重载副本
+/game/.godot/
+/game/addons/limboai/bin/~liblimboai.windows.editor.*.dll
+
 # 构建中间文件和本地发布目录
 build/
 bundle/

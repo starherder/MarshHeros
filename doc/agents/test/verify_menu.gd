@@ -2,11 +2,11 @@ extends SceneTree
 ## Run with a desktop display. Uses the game's own viewport, not OS input.
 
 const Main = preload("res://main.gd")
-const Preferences = preload("res://config/preferences.gd")
+const Preferences = preload("res://ui/preferences.gd")
 const TITLE := "MarshHeros"
 const VERSION := "0.17"
 const LAKE_TERRAIN := 2
-const CAPTURE_DIR := "res://../docs/agents/test/v" + VERSION + "/"
+const CAPTURE_DIR := "res://../doc/agents/test/v" + VERSION + "/"
 var main: Main
 var failed: bool = false
 var save_path: String = "user://test_%d.cfg" % OS.get_process_id()
@@ -94,7 +94,8 @@ func _click(point: Vector2) -> void:
 
 
 func _button(key: String) -> void:
-	var control: Control = main.get_node("%" + key)
+	var owner: Node = main.settings if key in ["Fullscreen", "Done"] else main
+	var control: Control = owner.get_node("%" + key)
 	await _click(control.get_global_rect().get_center())
 
 
@@ -107,9 +108,9 @@ func _run() -> void:
 	await _button("Options")
 	_check(main.settings.visible, "Settings button")
 	await _capture("settings")
-	await _click(main.volume.get_global_rect().position + Vector2(1.0, main.volume.size.y / 2.0))
+	await _click(main.settings.volume.get_global_rect().position + Vector2(1.0, main.settings.volume.size.y / 2.0))
 	_check(AudioServer.is_bus_mute(0), "Mute at zero")
-	main.volume.value = 37.0
+	main.settings.volume.value = 37.0
 	_check(not AudioServer.is_bus_mute(0), "Unmute")
 	_check(is_equal_approx(AudioServer.get_bus_volume_linear(0), 0.37), "Master volume")
 	await _button("Fullscreen")

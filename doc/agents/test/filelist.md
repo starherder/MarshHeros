@@ -62,11 +62,11 @@
 本版由制作人在 Godot 4.8 导入资源后，从仓库根目录运行以下命令。
 
 ```powershell
-godot --headless --path game --script ../docs/agents/test/verify_terrain.gd
-godot --headless --path game --script ../docs/agents/test/verify_board.gd
-godot --headless --path game --script ../docs/agents/test/verify_patrol.gd
-godot --headless --path game --script ../docs/agents/test/verify_combat.gd
-godot --path game --script ../docs/agents/test/verify_menu.gd
+godot --headless --path game --script ../doc/agents/test/verify_terrain.gd
+godot --headless --path game --script ../doc/agents/test/verify_board.gd
+godot --headless --path game --script ../doc/agents/test/verify_patrol.gd
+godot --headless --path game --script ../doc/agents/test/verify_combat.gd
+godot --path game --script ../doc/agents/test/verify_menu.gd
 ```
 
 - 地形脚本在场景入树前检查格子和外部 TileSet。它在副本上用 `set_cells_terrain_connect` 分别画森林、湖泊和草地，补齐 2×2 方块的最后一格，检查邻格共享角点变化和实际通行。检查棋盘初始化不覆盖改动，副本保存重载后可继续编辑。迁移对照仅适用于本版交付地图，主动改图后应按新地图调整基准。

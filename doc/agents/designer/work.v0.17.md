@@ -6,7 +6,7 @@
 
 [小兵](../../../game/config/soldier_stats.tres)保留 `skill` 撞击，新增 `alternate_skill` 挥砍，攻击时由程序随机选用。[流氓](../../../game/config/rogue_stats.tres)只用挥砍。土匪仍只用撞击，乌龟仍无技能。四枚棋子的血量、攻击、防御不变。
 
-[撞击](../../../game/config/impact.tres)与[挥砍](../../../game/config/slash.tres)共用 `ImpactSkill`，`resource_name` 分别为「撞击」「挥砍」。[中文翻译表](../../../game/config/zh.po)版本升至 0.17，新增 `IMPACT`、`SLASH`、`BLEED`（流血），并在 `HINT_MOVE` 说明随机攻击。
+[撞击](../../../game/config/skill_impact.tres)与[挥砍](../../../game/config/skill_slash.tres)共用 `ImpactSkill`，`resource_name` 分别为「撞击」「挥砍」。[中文翻译表](../../../game/config/zh.po)版本升至 0.17，新增 `IMPACT`、`SLASH`、`BLEED`（流血），并在 `HINT_MOVE` 说明随机攻击。
 
 ## 挥砍参数
 

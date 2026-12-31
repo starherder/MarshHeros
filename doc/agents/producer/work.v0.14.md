@@ -1,18 +1,18 @@
 # MarshHeros v0.14 · LimboAI
 
-2026-12-24 · [分工记录](history.md) · [行为树资源](../../../game/config/patrol.tres) · [开场截图](../test/v0.14/field.png)
+2026-12-24 · [分工记录](history.md) · [行为树资源](../../../game/bevtree/patrol.tres) · [开场截图](../test/v0.14/field.png)
 
 ## 玩法与编辑
 
 点击「开始」进入梁山泊。土匪沿右上方的 10 步路线巡逻，流氓沿左下方的 12 步路线巡逻。点击小兵后用 WASD 移动。路线、出生点、0.20 秒步时和 0.45 秒停留时间沿用 [board.tres](../../../game/config/board.tres)。
 
-使用仓库自带的 Godot 4.8 打开 [工程](../../../game/project.godot)，等待导入完成。在文件系统中双击 [patrol.tres](../../../game/config/patrol.tres) 查看或编辑 LimboAI 行为树。修改这份资源会影响两枚巡逻棋子，单独调整路线可分别修改 `patrol_points` 和 `rogue_patrol_points`。
+使用仓库自带的 Godot 4.8 打开 [工程](../../../game/project.godot)，等待导入完成。在文件系统中双击 [patrol.tres](../../../game/bevtree/patrol.tres) 查看或编辑 LimboAI 行为树。修改这份资源会影响两枚巡逻棋子，单独调整路线可分别修改 `patrol_points` 和 `rogue_patrol_points`。
 
 ## 分工与实现
 
 - PM 负责 [LimboAI v1.9.0](https://github.com/limbonaut/limboai/releases/tag/v1.9.0) 的 Godot 4.8 GDExtension 与许可文件。制作人负责工程版本、Windows 导出、集成与验收。
-- 2-程序在[棋盘场景](../../../game/play/board.tscn)中为土匪和流氓分别挂载 BTPlayer。两者共享树资源，各自拥有运行实例和[黑板](../../../game/piece/patrol_tree.gd)，记录路线、目标、方向、停留时间和移动回调。
-- 根节点 BTSequence 先[等待当前步进或停留结束](../../../game/piece/patrol_wait.gd)，再由 BTSelector 选择动作。若[已到路点](../../../game/piece/patrol_at_waypoint.gd)，则[切换目标并停留](../../../game/piece/patrol_turn.gd)。否则向棋盘[申请一步](../../../game/piece/patrol_step.gd)，申请失败时反向切换目标。成功起步后本次决策结束，下个物理帧从等待任务开始。
+- 2-程序在[棋盘场景](../../../game/scenes/demo.tscn)中为土匪和流氓分别挂载 BTPlayer。两者共享树资源，各自拥有运行实例和[黑板](../../../game/bevtree/patrol_tree.gd)，记录路线、目标、方向、停留时间和移动回调。
+- 根节点 BTSequence 先[等待当前步进或停留结束](../../../game/bevtree/patrol_wait.gd)，再由 BTSelector 选择动作。若[已到路点](../../../game/bevtree/patrol_at_waypoint.gd)，则[切换目标并停留](../../../game/bevtree/patrol_turn.gd)。否则向棋盘[申请一步](../../../game/bevtree/patrol_step.gd)，申请失败时反向切换目标。成功起步后本次决策结束，下个物理帧从等待任务开始。
 - [棋盘](../../../game/play/board.gd)先处理小兵输入，再手动更新土匪和流氓的树，最后统一推进三枚棋子。保留原有地形、起止格占用判定、渐快曲线和脚步音效。
 - 5-测试扩展[巡逻测试](../test/verify_patrol.gd)，核对 BTPlayer 的父节点、代理、实例、黑板以及每物理帧的更新次数。[菜单测试](../test/verify_menu.gd)按版本保存截图。各项回归说明见[测试清单](../test/filelist.md)。
 

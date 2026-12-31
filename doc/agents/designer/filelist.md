@@ -10,10 +10,10 @@
 | [soldier_stats.tres](../../../game/config/soldier_stats.tres) | v0.16 小兵属性及技能引用，v0.17 保留撞击，新增挥砍 | 2026-12-24 18:31:06 |
 | [bandit_stats.tres](../../../game/config/bandit_stats.tres) | v0.16 土匪属性及技能引用 | 2026-12-24 18:31:06 |
 | [rogue_stats.tres](../../../game/config/rogue_stats.tres) | v0.16 流氓属性及技能引用，v0.17 改用挥砍 | 2026-12-24 18:31:06 |
-| [impact.tres](../../../game/config/impact.tres) | v0.16 共享撞击技能的伤害、时长、位移、飘字及音效配置，v0.161 新增受击白闪时长，v0.17 补中文资源名 | 2026-12-24 18:31:06 |
+| [skill_impact.tres](../../../game/config/skill_impact.tres) | v0.16 共享撞击技能的伤害、时长、位移、飘字及音效配置，v0.161 新增受击白闪时长，v0.17 补中文资源名 | 2026-12-24 18:31:06 |
 | [work.v0.16.md](work.v0.16.md) | v0.16 策划工作记录与伤害推算 | 2026-12-24 18:31:28 |
 | [HAND_OVER.md](HAND_OVER.md) | 策划交接、资源接入和验收要点 | 2026-12-24 18:31:28 |
 | [turtle_stats.tres](../../../game/config/turtle_stats.tres) | v0.161 乌龟属性，血量 9999，攻防均为 0，技能留空 | 2026-12-24 18:48:02 |
 | [work.v0.161.md](work.v0.161.md) | v0.161 乌龟出生点与伤害推算、巡逻休息、撞击表现 | 2026-12-24 18:48:19 |
-| [slash.tres](../../../game/config/slash.tres) | v0.17 小兵与流氓共用的挥砍技能，配置流血、动作时长、位移、飘字和音效 | 2026-12-25 10:28:53 |
+| [skill_slash.tres](../../../game/config/skill_slash.tres) | v0.17 小兵与流氓共用的挥砍技能，配置流血、动作时长、位移、飘字和音效 | 2026-12-25 10:28:53 |
 | [work.v0.17.md](work.v0.17.md) | v0.17 技能分配、挥砍参数与单击流血伤害推算 | 2026-12-25 10:29:39 |

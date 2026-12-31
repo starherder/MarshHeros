@@ -1,6 +1,6 @@
 [gd_resource type="Resource" format=3]
 
-[ext_resource type="Script" path="res://config/preferences.gd" id="1"]
+[ext_resource type="Script" uid="uid://brr6x3x7xj7pq" path="res://ui/preferences.gd" id="1"]
 
 [resource]
 script = ExtResource("1")

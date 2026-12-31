@@ -7,8 +7,8 @@
 点击小兵，按 WASD 移动。上下左右相邻时继续向敌人移动即可撞击，长按可在恢复行动后继续攻击。挨打后可在对方后摇时反击或撤退。阵亡后按 Esc 返回菜单，再次开始会重置血量、选中状态和仇恨。
 
 - 1-策划提供[三组属性及技能数值](../designer/work.v0.16.md)和[中文提示](../../../game/config/zh.po)。小兵、土匪、流氓的血量分别为 180、80、70。实际扣血为 `min(剩余血量, max(1, 攻击 + 技能基础伤害 - 防御))`。
-- 制作人提供 [PieceStats](../../../game/config/piece_stats.gd)、[ImpactSkill](../../../game/config/impact_skill.gd)、[棋子场景](../../../game/piece/soldier.tscn)、[技能结算与表现](../../../game/piece/soldier.gd)、场景接入、阵亡提示、版本与发布。用 Godot 4.8 编辑 [impact.tres](../../../game/config/impact.tres) 可调整全员伤害、动作时间、位移、飘字与音效。若只改一名角色，另存技能副本并在对应的 [soldier_stats](../../../game/config/soldier_stats.tres)、[bandit_stats](../../../game/config/bandit_stats.tres) 或 [rogue_stats](../../../game/config/rogue_stats.tres) 中改绑 skill。当前血量只写在棋子实例。
-- 2-程序负责[棋盘](../../../game/play/board.gd)和 [LimboAI 行为树](../../../game/config/patrol.tres)。两名敌人分别持有黑板。未受击时只巡逻，遇阻折返。被小兵击中后分别追击、绕障、反击，彼此不互撞。小兵阵亡后存活的敌人回到原巡逻路线。
+- 制作人提供 [PieceStats](../../../game/piece/piece_stats.gd)、[ImpactSkill](../../../game/skills/impact_skill.gd)、[棋子场景](../../../game/piece/piece.tscn)、[技能结算与表现](../../../game/piece/piece.gd)、场景接入、阵亡提示、版本与发布。用 Godot 4.8 编辑 [skill_impact.tres](../../../game/config/skill_impact.tres) 可调整全员伤害、动作时间、位移、飘字与音效。若只改一名角色，另存技能副本并在对应的 [soldier_stats](../../../game/config/soldier_stats.tres)、[bandit_stats](../../../game/config/bandit_stats.tres) 或 [rogue_stats](../../../game/config/rogue_stats.tres) 中改绑 skill。当前血量只写在棋子实例。
+- 2-程序负责[棋盘](../../../game/play/board.gd)和 [LimboAI 行为树](../../../game/bevtree/patrol.tres)。两名敌人分别持有黑板。未受击时只巡逻，遇阻折返。被小兵击中后分别追击、绕障、反击，彼此不互撞。小兵阵亡后存活的敌人回到原巡逻路线。
 - 3-美术-UI 提供[血条、命中闪光和池化飘字](../artist/work.v0.16.md)。4-音频提供[撞击音效](../audio/work.v0.16.md)。5-测试编写[战斗回归](../test/work.v0.16.md)。助理负责[独立实战与配置验证](../assistant/HAND_OVER.md)。
 
 ## 判定和碰撞层

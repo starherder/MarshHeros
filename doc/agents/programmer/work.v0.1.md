@@ -4,7 +4,7 @@
 
 ## 接入
 
-- main 直接实例化 `res://play/board.tscn`，根节点为 `Node2D`。棋盘在进入场景后调用一次 `Field.generate(rules.map_size, rules.cell_size)`，用 `map_to_local()` 将小兵放在出生格中心。
+- main 直接实例化 `res://scenes/demo.tscn`，根节点为 `Node2D`。棋盘在进入场景后调用一次 `Field.generate(rules.map_size, rules.cell_size)`，用 `map_to_local()` 将小兵放在出生格中心。
 - 初始未选中，HUD 默认显示 `HINT_SELECT`。通过 `board.selection_changed.connect(_on_selection_changed)` 连接回调 `func _on_selection_changed(selected: bool) -> void`。仅在状态改变时发信号，选中显示 `HINT_MOVE`，取消后恢复 `HINT_SELECT`。
 - 点击由 `_unhandled_input` 接收。HUD 按钮应拦截点击，覆盖地图的装饰控件应使用 `MOUSE_FILTER_IGNORE`。
 - `res://config/board.tres` 已绑定到棋盘的 `rules`，类型为 `BoardRules`。地图 46 列 × 64 行，每格 64 px，出生格 (24, 31)，地图尺寸和格长须与地形配置保持一致。

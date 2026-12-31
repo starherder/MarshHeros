@@ -1,11 +1,11 @@
 extends SceneTree
-## godot --headless --path game --script ../docs/agents/test/verify_combat.gd
+## godot --headless --path game --script ../doc/agents/test/verify_combat.gd
 
 const Main = preload("res://main.gd")
 const Board = preload("res://play/board.gd")
-const Piece = preload("res://piece/soldier.gd")
-const IMPACT: ImpactSkill = preload("res://config/impact.tres")
-const SLASH: ImpactSkill = preload("res://config/slash.tres")
+const Piece = preload("res://piece/piece.gd")
+const IMPACT: ImpactSkill = preload("res://config/skill_impact.tres")
+const SLASH: ImpactSkill = preload("res://config/skill_slash.tres")
 
 var main: Main
 var board: Board

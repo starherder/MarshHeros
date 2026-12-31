@@ -1,11 +1,11 @@
-[gd_resource type="Resource" script_class="PieceStats" load_steps=4 format=3]
+[gd_resource type="Resource" script_class="PieceStats" format=3 uid="uid://dgg8gubx732y6"]
 
-[ext_resource type="Script" path="res://config/piece_stats.gd" id="1_stats"]
-[ext_resource type="Resource" path="res://config/impact.tres" id="2_impact"]
-[ext_resource type="Resource" path="res://config/slash.tres" id="3_slash"]
+[ext_resource type="Script" uid="uid://blv7xfl4kbxlt" path="res://piece/piece_stats.gd" id="2_4eugv"]
+[ext_resource type="Resource" path="res://config/skill_impact.tres" id="2_impact"]
+[ext_resource type="Resource" path="res://config/skill_slash.tres" id="3_slash"]
 
 [resource]
-script = ExtResource("1_stats")
+script = ExtResource("2_4eugv")
 max_hp = 180
 attack = 24
 defense = 10

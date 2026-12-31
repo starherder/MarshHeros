@@ -18,7 +18,7 @@
 
 ### GodotGAS 安装与兼容
 
-从 [YulRun 的 GodotGAS v1.1.2](https://github.com/yulrun/godot-gas/tree/466b877d368c9fb817586992756fc8e8bbc4f67d/GodotGAS) 安装到 [game/addons/GodotGAS](../../../game/addons/GodotGAS/)。保留 MIT 许可、编辑器、运行库及其调试器，省去示例、上游测试和迁移工具。工程启用插件与 GameplayCueManager 自动加载。[注册表](../../../game/config/godot_gas/tag_registry.tres)与自动生成的 GameplayTags 放在 game/config/godot_gas 下。升级插件时需复核以下五个脚本。
+从 [YulRun 的 GodotGAS v1.1.2](https://github.com/yulrun/godot-gas/tree/466b877d368c9fb817586992756fc8e8bbc4f67d/GodotGAS) 安装到 [game/addons/GodotGAS](../../../game/addons/GodotGAS/)。保留 MIT 许可、编辑器、运行库及其调试器，省去示例、上游测试和迁移工具。工程启用插件与 GameplayCueManager 自动加载。[注册表](../../../game/skills/godot_gas/tag_registry.tres)与自动生成的 GameplayTags 放在 game/skills/godot_gas 下。升级插件时需复核以下五个脚本。
 
 | 文件 | Godot 4.8 适配 |
 | --- | --- |
@@ -44,7 +44,7 @@ Windows 目录含 7 个文件。文件与产品版本均为 0.17.0.0。核对了
 
 ## v0.161 撞击热修
 
-2026-12-24 · [三连击实录](impact_v0161_heavy.gif) · [当前配置](../../../game/config/impact.tres)
+2026-12-24 · [三连击实录](impact_v0161_heavy.gif) · [当前配置](../../../game/config/skill_impact.tres)
 
 60 Hz 第 6 帧命中，前冲 28 像素、受击后移 22 像素。两枚棋面定住 0.05 秒后分别回位。实录连续命中间隔 23 帧。伤害与属性不变。下文的第 15 帧数据和旧动图仅供对比。
 

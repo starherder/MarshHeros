@@ -1,9 +1,7 @@
-[gd_resource type="Resource" script_class="PieceStats" load_steps=2 format=3]
+[gd_resource type="Resource" script_class="PieceStats" format=3 uid="uid://bcvqh6rs7saik"]
 
-[ext_resource type="Script" path="res://config/piece_stats.gd" id="1_stats"]
+[ext_resource type="Script" uid="uid://blv7xfl4kbxlt" path="res://piece/piece_stats.gd" id="1_j33bx"]
 
 [resource]
-script = ExtResource("1_stats")
+script = ExtResource("1_j33bx")
 max_hp = 9999
-attack = 0
-defense = 0

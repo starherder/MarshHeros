@@ -1,26 +1,12 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dwi8gbrdiyihb"]
 
-[ext_resource type="Script" path="res://piece/soldier.gd" id="1_soldier"]
+[ext_resource type="Script" uid="uid://ds7rb2cjhku10" path="res://piece/piece.gd" id="1_soldier"]
 [ext_resource type="SystemFont" path="res://art/kai.tres" id="2_kai"]
 [ext_resource type="Resource" path="res://config/board.tres" id="3_rules"]
-[ext_resource type="Resource" path="res://config/soldier_stats.tres" id="4_stats"]
-[ext_resource type="PackedScene" path="res://piece/combat_feedback.tscn" id="5_feedback"]
-[ext_resource type="Shader" path="res://piece/hit_flash.gdshader" id="6_flash"]
-[ext_resource type="Script" path="res://piece/combat_abilities.gd" id="7_abilities"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_hit"]
-shader = ExtResource("6_flash")
-shader_parameter/flash = 0.0
-shader_parameter/bleed = 0.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bleed"]
-draw_center = false
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-shadow_color = Color(1, 0.015, 0.03, 1)
-shadow_size = 15
+[ext_resource type="Resource" uid="uid://dgg8gubx732y6" path="res://config/soldier_stats.tres" id="4_stats"]
+[ext_resource type="PackedScene" path="res://skills/combat_feedback.tscn" id="5_feedback"]
+[ext_resource type="Shader" uid="uid://cql1a7o100mvl" path="res://skills/hit_flash.gdshader" id="6_flash"]
+[ext_resource type="Script" uid="uid://by03m1it3vrt" path="res://skills/combat_abilities.gd" id="7_abilities"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_face"]
 resource_local_to_scene = true
@@ -38,7 +24,6 @@ corner_detail = 12
 shadow_color = Color(0.117647, 0.047059, 0.015686, 0.48)
 shadow_size = 3
 shadow_offset = Vector2(0, 2)
-anti_aliasing = true
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_inner"]
 draw_center = false
@@ -52,7 +37,6 @@ corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 corner_detail = 12
-anti_aliasing = true
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cell"]
 resource_local_to_scene = true
@@ -60,7 +44,21 @@ resource_local_to_scene = true
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hit"]
 resource_local_to_scene = true
 
-[node name="Soldier" type="CharacterBody2D"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hit"]
+shader = ExtResource("6_flash")
+shader_parameter/flash = 0.0
+shader_parameter/bleed = 0.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bleed"]
+draw_center = false
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(1, 0.015, 0.03, 1)
+shadow_size = 15
+
+[node name="Soldier" type="CharacterBody2D" unique_id=1715885802]
 collision_mask = 0
 script = ExtResource("1_soldier")
 rules = ExtResource("3_rules")
@@ -68,42 +66,41 @@ stats = ExtResource("4_stats")
 face = SubResource("StyleBoxFlat_face")
 inner_line = SubResource("StyleBoxFlat_inner")
 
-[node name="Abilities" type="Node" parent="."]
+[node name="Abilities" type="Node" parent="." unique_id=1724494768]
 unique_name_in_owner = true
 script = ExtResource("7_abilities")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=772379095]
 unique_name_in_owner = true
 shape = SubResource("RectangleShape2D_cell")
 
-[node name="ImpactArea" type="Area2D" parent="."]
+[node name="ImpactArea" type="Area2D" parent="." unique_id=594917980]
 unique_name_in_owner = true
 collision_layer = 0
 monitoring = false
 monitorable = false
 
-[node name="ImpactShape" type="CollisionShape2D" parent="ImpactArea"]
+[node name="ImpactShape" type="CollisionShape2D" parent="ImpactArea" unique_id=1270216648]
 unique_name_in_owner = true
 shape = SubResource("RectangleShape2D_hit")
 
-[node name="HitSound" type="AudioStreamPlayer2D" parent="."]
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=1395482744]
 unique_name_in_owner = true
 max_distance = 800.0
 
-[node name="Visual" type="Node2D" parent="."]
+[node name="Visual" type="Node2D" parent="." unique_id=785259017]
 unique_name_in_owner = true
 material = SubResource("ShaderMaterial_hit")
 
-[node name="BleedGlow" type="Panel" parent="Visual"]
+[node name="BleedGlow" type="Panel" parent="Visual" unique_id=901515194]
 unique_name_in_owner = true
 visible = false
 show_behind_parent = true
 mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bleed")
 
-[node name="Label" type="Label" parent="Visual"]
+[node name="Label" type="Label" parent="Visual" unique_id=436610550]
 unique_name_in_owner = true
-mouse_filter = 2
 theme_override_colors/font_color = Color(1, 0.972549, 0.87451, 1)
 theme_override_colors/font_shadow_color = Color(0.329412, 0.05098, 0.015686, 0.72)
 theme_override_constants/shadow_offset_x = 0
@@ -114,26 +111,26 @@ text = "SOLDIER"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Pointer" type="Node2D" parent="."]
+[node name="Pointer" type="Node2D" parent="." unique_id=1340927956]
 unique_name_in_owner = true
-z_index = 2
 visible = false
+z_index = 2
 
-[node name="Tip" type="Polygon2D" parent="Pointer"]
+[node name="Tip" type="Polygon2D" parent="Pointer" unique_id=1784690325]
 unique_name_in_owner = true
 color = Color(0.411765, 0.207843, 0.082353, 1)
+antialiased = true
 polygon = PackedVector2Array(-13, -16, 0, -13, 13, -16, 0, 0)
-antialiased = true
 
-[node name="Gold" type="Polygon2D" parent="Pointer/Tip"]
+[node name="Gold" type="Polygon2D" parent="Pointer/Tip" unique_id=1484974665]
 color = Color(1, 0.811765, 0.145098, 1)
+antialiased = true
 polygon = PackedVector2Array(-10, -14, 0, -11.5, 10, -14, 0, -2)
-antialiased = true
 
-[node name="Light" type="Polygon2D" parent="Pointer/Tip"]
+[node name="Light" type="Polygon2D" parent="Pointer/Tip" unique_id=1199493196]
 color = Color(1, 0.972549, 0.67451, 1)
-polygon = PackedVector2Array(-10, -14, 0, -11.5, 0, -2)
 antialiased = true
+polygon = PackedVector2Array(-10, -14, 0, -11.5, 0, -2)
 
-[node name="CombatFeedback" parent="." instance=ExtResource("5_feedback")]
+[node name="CombatFeedback" parent="." unique_id=1205250678 instance=ExtResource("5_feedback")]
 unique_name_in_owner = true

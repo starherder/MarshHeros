@@ -1,58 +1,40 @@
 extends Node
 
 const Board = preload("res://play/board.gd")
-const Preferences = preload("res://config/preferences.gd")
-const BOARD_SCENE: PackedScene = preload("res://play/board.tscn")
+const Preferences = preload("res://ui/preferences.gd")
+const Settings = preload("res://ui/settings.gd")
+const BOARD_SCENE: PackedScene = preload("res://scenes/demo.tscn")
 
 @export var preferences: Preferences
 
 @onready var menu: Control = %Menu
-@onready var settings: Control = %Settings
+@onready var settings: Settings = %Settings
 @onready var hud: Control = %HUD
 @onready var music: AudioStreamPlayer = %Music
-@onready var fullscreen: CheckButton = %Fullscreen
-@onready var volume: HSlider = %Volume
-@onready var volume_label: Label = %VolumeLabel
 @onready var hint: Label = %Hint
 
 var board: Board
 
 
+func _enter_tree() -> void:
+	(get_node("UI/Menu/Settings") as Settings).preferences = preferences
+
+
 func _ready() -> void:
-	preferences.restore()
 	get_window().title = tr("TITLE")
 	%Version.text = tr("VERSION") % ProjectSettings.get_setting("application/config/version")
 	%Start.pressed.connect(_start)
 	%Options.pressed.connect(_show_settings)
-	%Done.pressed.connect(_close_settings)
+	settings.closed.connect(_close_settings)
 	%Back.pressed.connect(_return_to_menu)
-	fullscreen.toggled.connect(_toggle_fullscreen)
-	volume.value_changed.connect(_change_volume)
 
 
 func _show_settings() -> void:
-	fullscreen.set_pressed_no_signal(preferences.fullscreen)
-	volume.set_value_no_signal(preferences.volume)
-	volume_label.text = "%d%%" % preferences.volume
 	%Actions.hide()
-	settings.show()
-
-
-func _toggle_fullscreen(enabled: bool) -> void:
-	preferences.fullscreen = enabled
-	preferences.apply_display()
-	preferences.save()
-
-
-func _change_volume(value: float) -> void:
-	preferences.volume = roundi(value)
-	preferences.apply_volume()
-	volume_label.text = "%d%%" % preferences.volume
+	settings.open_settings()
 
 
 func _close_settings() -> void:
-	preferences.save()
-	settings.hide()
 	%Actions.show()
 
 
@@ -85,12 +67,5 @@ func _return_to_menu() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed(&"ui_cancel"):
-		if settings.visible:
-			_close_settings()
-		elif board != null:
+		if board != null:
 			_return_to_menu()
-
-
-func _notification(what: int) -> void:
-	if what == NOTIFICATION_WM_CLOSE_REQUEST and settings.visible:
-		preferences.save()

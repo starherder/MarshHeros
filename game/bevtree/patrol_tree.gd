@@ -1,6 +1,6 @@
 extends BTPlayer
 
-const Piece = preload("res://piece/soldier.gd")
+const Piece = preload("res://piece/piece.gd")
 
 
 func setup(piece: Piece, player: Piece, points: Array[Vector2i], try_step: Callable,
